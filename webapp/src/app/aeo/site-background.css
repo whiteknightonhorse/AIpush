@@ -1,0 +1,29 @@
+/* The site page background: base/mantle and the glow colours it is built from, light (Latte) and dark (Mocha).
+   One source for the home page (aeo.css) and /fleet-live (fleet-live.css); both import this file. */
+
+:root,
+:root[data-theme="light"] {
+  --ctp-base:    #eff1f5;
+  --ctp-mantle:  #e6e9ef;
+  --ctp-lavender:#7287fd;
+  --ctp-mauve:   #8839ef;
+  --ctp-yellow:  #df8e1d;
+
+  --gradient-background:
+    radial-gradient(1100px 620px at 78% -8%, color-mix(in oklab, var(--ctp-yellow) 12%, transparent), transparent 60%),
+    radial-gradient(900px 560px at 8% 8%,   color-mix(in oklab, var(--ctp-lavender) 9%, transparent), transparent 60%),
+    linear-gradient(180deg, var(--ctp-base), var(--ctp-mantle));
+}
+
+:root[data-theme="dark"] {
+  --ctp-base:    #1e1e2e;
+  --ctp-mantle:  #181825;
+  --ctp-lavender:#b4befe;
+  --ctp-mauve:   #cba6f7;
+  --ctp-yellow:  #f9e2af;
+
+  --gradient-background:
+    radial-gradient(1100px 620px at 80% -10%, color-mix(in oklab, var(--ctp-yellow) 13%, transparent), transparent 58%),
+    radial-gradient(900px 560px at 6% 6%,    color-mix(in oklab, var(--ctp-mauve) 12%, transparent), transparent 58%),
+    linear-gradient(180deg, var(--ctp-base), var(--ctp-mantle));
+}

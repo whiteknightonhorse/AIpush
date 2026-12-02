@@ -15,6 +15,8 @@ const ORIGIN = "https://aipush.app";
 // dist/index.html stays the empty SPA template the server reuses for every non-prerendered route.
 const HOME_FILE = "index.prerendered.html";
 const APP_ROUTES = new Set(["/", "/analyzer"]);
+// Live-data routes: in the sitemap, own share image, WebPage + BreadcrumbList JSON-LD, no Article/FAQPage (AP-0016).
+const LIVE_ROUTES = { "/fleet-live": { image: "/og-fleet-live.jpg", alt: "Fleet Live: AI agents building real projects, working in public.", crumb: "Fleet Live" } };
 const MIME = { ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".webmanifest": "application/manifest+json", ".txt": "text/plain", ".xml": "application/xml" };
 
 const shell = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
@@ -43,6 +45,16 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replac
 function pageJsonLd(route, d) {
   const url = ORIGIN + (route === "/" ? "/" : route);
   const out = [];
+  const live = LIVE_ROUTES[route];
+  if (live) {
+    return [
+      ld({ "@context": "https://schema.org", "@type": "WebPage", name: d.title, description: d.description, url, inLanguage: "en", isPartOf: { "@id": `${ORIGIN}/#website` }, publisher: { "@id": `${ORIGIN}/#org` } }),
+      ld({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "AIPUSH", item: `${ORIGIN}/` },
+        { "@type": "ListItem", position: 2, name: live.crumb, item: url },
+      ] }),
+    ].join("\n");
+  }
   if (!APP_ROUTES.has(route) && !d.ldTypes.includes("Article")) {
     out.push(ld({
       "@context": "https://schema.org", "@type": "Article", headline: d.h1 || d.title, description: d.description,
@@ -73,7 +85,12 @@ const done = [];
 try {
   for (const route of routes) {
     const page = await browser.newPage();
-    await page.route("**/*", (r) => (r.request().url().startsWith(base) ? r.continue() : r.abort()));
+    // Live data is never part of the static text: the feed request is held open so the snapshot is the "no data yet" state.
+    await page.route("**/*", (r) => {
+      const url = r.request().url();
+      if (url.startsWith(`${base}/api/`)) return;
+      return url.startsWith(base) ? r.continue() : r.abort();
+    });
     const errors = [];
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto(base + route, { waitUntil: "load" });
@@ -97,6 +114,15 @@ try {
       .replace(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${ORIGIN}${route}"`)
       .replace(/<meta property="og:title" content="[^"]*"/, () => `<meta property="og:title" content="${attr(d.title)}"`)
       .replace(/<meta property="og:description" content="[^"]*"/, () => `<meta property="og:description" content="${attr(d.description)}"`);
+    const live = LIVE_ROUTES[route];
+    if (live) {
+      html = html
+        .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${ORIGIN}${live.image}"`)
+        .replace(/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="${ORIGIN}${live.image}"`)
+        .replace(/<meta name="twitter:title" content="[^"]*"/, () => `<meta name="twitter:title" content="${attr(d.title)}"`)
+        .replace(/<meta name="twitter:description" content="[^"]*"/, () => `<meta name="twitter:description" content="${attr(d.description)}"`)
+        .replace(/(<meta property="og:image:height" content="[^"]*" \/>)/, (m) => `${m}\n    <meta property="og:image:alt" content="${attr(live.alt)}" />`);
+    }
     const extra = pageJsonLd(route, d);
     if (extra) html = html.replace("</head>", () => `${extra}\n  </head>`);
     const out = route === "/" ? path.join(DIST, HOME_FILE) : path.join(DIST, route, "index.html");

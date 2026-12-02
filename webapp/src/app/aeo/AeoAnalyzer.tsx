@@ -14,6 +14,8 @@
    title + issue, no fix text); only those 3 fails carry copy/goal/how. */
 import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import "./aeo.css";
+import { SiteFooter } from "../components/SiteFooter";
+import { ThemeToggle } from "../components/ThemeToggle";
 import { adapt, freeFixes as pickFreeFixes, fixCountLine, type Check, type Category, type Data, type Level, type Status } from "./adapt";
 
 type CSS = React.CSSProperties;
@@ -118,23 +120,6 @@ const STATUS_META: Record<Status, { color: string; dim: string; bd: string; icon
   skip: { color: "var(--text-tertiary)", dim: "var(--surface-inset)", bd: "var(--surface-border)", icon: I.minus },
   info: { color: "var(--text-tertiary)", dim: "var(--surface-inset)", bd: "var(--surface-border)", icon: I.info },
 };
-
-/* ============================================================ theme */
-function applyTheme(t: string) { document.documentElement.setAttribute("data-theme", t); }
-function initialTheme(): string {
-  const saved = localStorage.getItem("aeo-theme");
-  if (saved === "light" || saved === "dark") return saved;
-  return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-}
-function ThemeToggle({ theme, setTheme }: { theme: string; setTheme: (v: string) => void }) {
-  return (
-    <button aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      style={{ width: 40, height: 40, borderRadius: 999, display: "grid", placeItems: "center", cursor: "pointer", fontSize: 18, background: "var(--surface-card)", color: "var(--text-secondary)", border: "1px solid var(--surface-border)", boxShadow: "var(--shadow-sm)" }}>
-      {theme === "dark" ? <I.sun /> : <I.moon />}
-    </button>
-  );
-}
 
 /* ============================================================ small UI */
 function Spinner({ sm }: { sm?: boolean }) {
@@ -284,7 +269,7 @@ function FixCard({ check, density = "comfy", defaultOpen }: { check: Check; dens
             <Field label="How to implement">
               <span style={{ display: "grid", gap: 8 }}>
                 {check.how && <span style={{ color: "var(--text-secondary)" }}>{check.how}</span>}
-                {check.tech && <pre style={{ margin: 0, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--surface-inset)", fontFamily: "ui-monospace,SFMono-Regular,Menlo,monospace", fontSize: 12.5, lineHeight: 1.5, overflowX: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>{check.tech}</pre>}
+                {check.tech && <pre style={{ margin: 0, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--surface-inset)", fontFamily: "var(--font-mono)", fontSize: 12.5, lineHeight: 1.5, overflowX: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>{check.tech}</pre>}
               </span>
             </Field>
           )}
@@ -470,7 +455,7 @@ function CopyAllModal({ bundle, gated, freeCount, totalCount, onClose }: { bundl
           </div>
           <button onClick={onClose} aria-label="Close" style={{ flex: "none", width: 44, height: 44, borderRadius: 999, display: "grid", placeItems: "center", background: "var(--surface-card-strong)", border: "1px solid var(--surface-border)", color: "var(--text-secondary)", cursor: "pointer", fontSize: 16 }}><I.x /></button>
         </div>
-        <pre className="scroll-thin" style={{ margin: "0 22px", flex: 1, overflow: "auto", padding: "16px 18px", fontSize: 12.5, lineHeight: 1.6, fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace", color: "var(--text-secondary)", whiteSpace: "pre-wrap", background: "var(--surface-card-strong)", border: "1px solid var(--surface-border)", borderRadius: "var(--radius-md)" }}>{bundle}</pre>
+        <pre className="scroll-thin" style={{ margin: "0 22px", flex: 1, overflow: "auto", padding: "16px 18px", fontSize: 12.5, lineHeight: 1.6, fontFamily: "var(--font-mono)", color: "var(--text-secondary)", whiteSpace: "pre-wrap", background: "var(--surface-card-strong)", border: "1px solid var(--surface-border)", borderRadius: "var(--radius-md)" }}>{bundle}</pre>
         <div style={{ padding: "16px 22px 20px" }}><CopyButton text={bundle} label={gated ? "Copy free instructions" : "Copy all instructions"} primary full /></div>
       </div>
     </div>
@@ -794,7 +779,6 @@ class ResultsBoundary extends React.Component<{ data: Data | null; onScanAnother
 
 /* ============================================================ root */
 export function AeoAnalyzer() {
-  const [theme, setThemeState] = useState(initialTheme);
   const [screen, setScreen] = useState<"landing" | "scanning" | "results">("landing");
   const [data, setData] = useState<Data | null>(null);
   const [scanId, setScanId] = useState<string>("");
@@ -811,8 +795,6 @@ export function AeoAnalyzer() {
   const [busy, setBusy] = useState(false);
   const leadFired = useRef(false);
 
-  const setTheme = (v: string) => { setThemeState(v); applyTheme(v); localStorage.setItem("aeo-theme", v); };
-  useEffect(() => { applyTheme(theme); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { window.scrollTo(0, 0); }, [screen]);
   // Fire the lead conversion exactly once, on the confirmed unlock (server-verified
   // /full -> unlocked), not on the unconfirmed subscribe submit. This counts only
@@ -920,24 +902,10 @@ export function AeoAnalyzer() {
       <div aria-live="polite" role="status" style={{ position: "absolute", width: 1, height: 1, padding: 0, margin: -1, overflow: "hidden", clip: "rect(0 0 0 0)", whiteSpace: "nowrap", border: 0 }}>
         {screen === "results" && data ? (data.score === null ? "AEO scan complete. Our scanner was refused, so nothing was measured." : `AEO scan complete. Your site scored ${data.score} out of 100.`) : ""}
       </div>
-      <div style={{ position: "fixed", top: 16, right: 16, zIndex: 40 }}>
-        <ThemeToggle theme={theme} setTheme={setTheme} />
-      </div>
+      <ThemeToggle />
 
       {screen === "landing" && <Landing onAnalyze={startScan} busy={busy} error={landingError} />}
-      {screen === "landing" && (
-        <footer style={{ padding: "18px 18px 30px", display: "flex", justifyContent: "center" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 13, fontSize: 12.5, color: "var(--text-tertiary)", flexWrap: "wrap", justifyContent: "center" }}>
-            <a href="/analysis" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>AEO Analysis</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <a href="/privacy" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>Privacy</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <a href="/terms" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>Terms</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <span>© AIPUSH</span>
-          </div>
-        </footer>
-      )}
+      {screen === "landing" && <SiteFooter />}
       {screen === "scanning" && <Scanning url={data?.url || ""} ready={scanReady} onDone={() => setScreen("results")} />}
       {screen === "results" && data && (
         <ResultsBoundary key={scanId + (unlocked ? ":u" : "")} data={data} onScanAnother={() => { setScreen("landing"); setData(null); setLandingError(""); }}>
@@ -947,19 +915,7 @@ export function AeoAnalyzer() {
         </ResultsBoundary>
       )}
 
-      {(sent || unlocked) && screen === "results" && (
-        <footer style={{ padding: "22px 18px 30px", display: "flex", justifyContent: "center" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 12.5, color: "var(--text-tertiary)" }}>
-            <a href="/analysis" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>AEO Analysis</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <a href="/privacy" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>Privacy</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <a href="/terms" style={{ color: "var(--text-tertiary)", textDecoration: "none" }}>Terms</a>
-            <span style={{ width: 3, height: 3, borderRadius: 9, background: "var(--text-tertiary)" }} />
-            <span>© AIPUSH</span>
-          </div>
-        </footer>
-      )}
+      {(sent || unlocked) && screen === "results" && <SiteFooter />}
     </div>
   );
 }

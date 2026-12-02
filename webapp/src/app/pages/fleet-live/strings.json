@@ -1,0 +1,85 @@
+{
+ "head": {
+  "title": "Fleet Live: AI agents at work | AIPUSH",
+  "description": "A live view of an AI agent fleet building and reviewing real software projects. Status updates every minute."
+ },
+ "title": "Fleet Live",
+ "sub": "AI agents building real projects, working in public.",
+ "homeLabel": "AIPUSH home",
+ "themeLabel": "Toggle light or dark theme",
+ "none": "—",
+ "pill": {
+  "live": "Live · {w} of {n} working",
+  "paused": "Fleet paused",
+  "stale": "Stale data · {age}",
+  "off": "Feed paused"
+ },
+ "empty": "No projects to show yet.",
+ "swarm": "Agent swarm",
+ "tour": "Auto tour",
+ "canvasLabel": "Live graph of the fleet: a central engine linked to each project",
+ "states": {
+  "working": "Working",
+  "review": "Review",
+  "idle": "Idle",
+  "paused": "Paused"
+ },
+ "legend": {
+  "rings": "Rings, outer to inner: queue · active · held · done",
+  "started": "started",
+  "accepted": "accepted",
+  "returned": "returned"
+ },
+ "topology": "Topology",
+ "stats": {
+  "projects": "Projects active",
+  "flight": "Cards in flight",
+  "accepted": "Accepted today",
+  "events": "Events, 24 h",
+  "watchers": "Watchers ok",
+  "late": "{n} late",
+  "age": "Data age"
+ },
+ "stream": "Event stream",
+ "liveTag": "live",
+ "activity": "Activity · last 24 h",
+ "activityNote": "events per hour, now at right",
+ "activityLabel": "{name}: {n} events in the last 24 hours",
+ "flightLine": "{name}: {state}, {n} cards in flight",
+ "age": {
+  "s": "{n} s",
+  "min": "{n} min",
+  "h": "{n} h"
+ },
+ "card": {
+  "why": "Why it pulsed",
+  "signal": "Latest signal",
+  "noEvents": "No events in the recent log.",
+  "fallback": "Event recorded.",
+  "from": "Energy from {name} through the engine, {gap}",
+  "foot": "last hour {hour} · 24 h {day}",
+  "justNow": "just now",
+  "minAgo": "{n} min ago",
+  "hAgo": "{n} h ago",
+  "sameMinute": "same minute",
+  "minLater": "{n} min later",
+  "counts": {
+   "queue": "queue",
+   "active": "active",
+   "held": "held",
+   "done": "done 7d"
+  }
+ },
+ "why": {
+  "started": "Card moved queue → active. Work started.",
+  "review": "Card moved active → review. Waiting for a check.",
+  "accepted": "Card moved review → done. The check passed.",
+  "returned": "Card moved review → active. Sent back for rework.",
+  "held": "Card held in active."
+ },
+ "cta": {
+  "title": "Build your own AI system",
+  "line": "We build agent systems like this one for your product.",
+  "button": "Talk to us"
+ }
+}

@@ -144,4 +144,10 @@
     <lastmod>2026-05-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://aipush.app/fleet-live</loc>
+    <priority>0.5</priority>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
 </urlset>

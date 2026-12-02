@@ -6,10 +6,10 @@
    Source of truth: claude.ai/design prototype (temp/aeo-design/styles.css).
    ============================================================ */
 
+@import "./site-background.css";
+
 :root,
 :root[data-theme="light"] {
-  --ctp-base:    #eff1f5;
-  --ctp-mantle:  #e6e9ef;
   --ctp-crust:   #dce0e8;
   --ctp-text:    #4c4f69;
   --ctp-sub1:    #5c5f77;
@@ -21,20 +21,13 @@
   --ctp-overlay1:#8c8fa1;
   --ctp-overlay2:#7c7f93;
   --ctp-blue:    #1e66f5;
-  --ctp-lavender:#7287fd;
-  --ctp-mauve:   #8839ef;
   --ctp-green:   #40a02b;
-  --ctp-yellow:  #df8e1d;
   --ctp-red:     #d20f39;
   --ctp-peach:   #fe640b;
   --ctp-teal:    #179299;
   --ctp-sky:     #04a5e5;
 
   --surface-background: var(--ctp-base);
-  --gradient-background:
-    radial-gradient(1100px 620px at 78% -8%, color-mix(in oklab, var(--ctp-yellow) 12%, transparent), transparent 60%),
-    radial-gradient(900px 560px at 8% 8%,   color-mix(in oklab, var(--ctp-lavender) 9%, transparent), transparent 60%),
-    linear-gradient(180deg, var(--ctp-base), var(--ctp-mantle));
 
   --surface-card:        #ffffff;
   --surface-card-strong: var(--ctp-mantle);
@@ -86,8 +79,6 @@
 }
 
 :root[data-theme="dark"] {
-  --ctp-base:    #1e1e2e;
-  --ctp-mantle:  #181825;
   --ctp-crust:   #11111b;
   --ctp-text:    #cdd6f4;
   --ctp-sub1:    #bac2de;
@@ -99,20 +90,13 @@
   --ctp-overlay1:#7f849c;
   --ctp-overlay2:#9399b2;
   --ctp-blue:    #89b4fa;
-  --ctp-lavender:#b4befe;
-  --ctp-mauve:   #cba6f7;
   --ctp-green:   #a6e3a1;
-  --ctp-yellow:  #f9e2af;
   --ctp-red:     #f38ba8;
   --ctp-peach:   #fab387;
   --ctp-teal:    #94e2d5;
   --ctp-sky:     #89dceb;
 
   --surface-background: var(--ctp-base);
-  --gradient-background:
-    radial-gradient(1100px 620px at 80% -10%, color-mix(in oklab, var(--ctp-yellow) 13%, transparent), transparent 58%),
-    radial-gradient(900px 560px at 6% 6%,    color-mix(in oklab, var(--ctp-mauve) 12%, transparent), transparent 58%),
-    linear-gradient(180deg, var(--ctp-base), var(--ctp-mantle));
 
   --surface-card:        #232336;
   --surface-card-strong: var(--ctp-mantle);

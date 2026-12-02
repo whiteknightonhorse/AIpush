@@ -32,6 +32,7 @@ Crawler access has two layers (https://aipush.app/methodology#crawler-access): r
 - [robots.txt](https://aipush.app/robots.txt)
 - [llms-full.txt](https://aipush.app/llms-full.txt)
 - [Methodology](https://aipush.app/methodology): every check, its weight and its goal.
+- [Fleet Live](https://aipush.app/fleet-live): a live view of an AI agent fleet building and reviewing real software projects.
 - [AI catalog (ARD)](https://aipush.app/.well-known/ai-catalog.json)
 - [API catalog](https://aipush.app/.well-known/api-catalog)
 - [security.txt](https://aipush.app/.well-known/security.txt)

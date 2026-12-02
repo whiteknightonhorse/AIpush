@@ -2,6 +2,7 @@ import "./styles.css";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { useTheme } from "./useTheme";
+import { SiteFooter } from "./app/components/SiteFooter";
 import {
   BrowserRouter,
   Routes,
@@ -269,8 +270,6 @@ function Shell({ children }: { children: React.ReactNode }) {
   const isMipPage = location.pathname === "/mip";
   const isAdPage = location.pathname.startsWith("/ads/") || location.pathname === "/get-indexed-by-ai" || location.pathname === "/how-chatgpt-recommends-businesses";
   const isLoginPage = location.pathname === "/login";
-  const isDashboardPage = location.pathname === "/dashboard";
-  const isClientPage = location.pathname === "/client";
   const isMinimalShell = isAdPage || isLoginPage;
   const [shellAuth, setShellAuth] = React.useState<"unknown" | "anon" | "authed">("unknown");
   React.useEffect(() => {
@@ -314,31 +313,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 
       <div className="app-content" id="main-content">{children}</div>
 
-      {!isMinimalShell && (isDashboardPage || isClientPage) ? (
-        <footer className="footer footer--uxfix" data-testid="shell-footer">
-          <div className="container">
-            <div className="footer-bottom--uxfix" style={{ display: "flex", justifyContent: "center", gap: 16, flexWrap: "wrap", fontSize: 13 }}>
-              <span>&copy; {new Date().getFullYear()} AIPUSH</span>
-              <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ opacity: 0.7 }}>Privacy</a>
-              <a href="/privacy#terms" target="_blank" rel="noopener noreferrer" style={{ opacity: 0.7 }}>Terms of Service</a>
-              <a href="mailto:support@aipush.app" style={{ opacity: 0.7 }}>Contact</a>
-            </div>
-          </div>
-        </footer>
-      ) : !isMinimalShell ? (
-        <footer className="footer footer--uxfix" data-testid="shell-footer">
-          <div className="container">
-            <div className="footer-bottom--uxfix" style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 16, flexWrap: "wrap", fontSize: 13 }}>
-              <Link to="/" style={{ opacity: 0.7 }}>Free analyzer</Link>
-              <Link to="/privacy" style={{ opacity: 0.7 }}>Privacy</Link>
-              <Link to="/privacy#terms" style={{ opacity: 0.7 }}>Terms</Link>
-              <a href="mailto:support@aipush.app" style={{ opacity: 0.7 }}>Contact</a>
-              <a href="https://github.com/whiteknightonhorse/AIpush" target="_blank" rel="noopener noreferrer" style={{ opacity: 0.7 }}>GitHub</a>
-              <span>&copy; {new Date().getFullYear()} AIPUSH</span>
-            </div>
-          </div>
-        </footer>
-      ) : null}
+      {!isMinimalShell && <SiteFooter />}
     </div>
   );
 }
@@ -2866,6 +2841,8 @@ function RequireAdminAuth({ children }: { children: React.ReactElement }) {
   return children;
 }
 
+const FleetLive = React.lazy(() => import("./app/pages/fleet-live/FleetLive").then((m) => ({ default: m.FleetLive })));
+
 function AppRoutes() {
   return (
     <Routes>
@@ -2875,6 +2852,8 @@ function AppRoutes() {
       {/* AEO Analyzer — standalone, NO site header/footer (own chrome only) */}
       <Route path="/" element={<AeoAnalyzer />} />
       <Route path="/analyzer" element={<AeoAnalyzer />} />
+      {/* Fleet Live — standalone (stream frame has no site chrome), public, linked from the shell footer */}
+      <Route path="/fleet-live" element={<React.Suspense fallback={null}><FleetLive /></React.Suspense>} />
       <Route path="*" element={<ShellRoutes />} />
     </Routes>
   );

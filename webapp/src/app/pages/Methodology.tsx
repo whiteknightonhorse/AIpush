@@ -64,20 +64,23 @@ export function Methodology() {
 
         <h2 id="where-to-see-ai-use">Where to see whether AI answers use your site</h2>
         <p>
-          The AIPUSH score measures readiness. It does not measure citations or visits. To see those, look here (checked 12 November 2026):
+          The AIPUSH score measures readiness. It does not measure citations or visits. To see those, look here:
         </p>
         <ul>
           <li>
-            Google AI Overviews and AI Mode: counted inside the Performance report of Google Search Console, within the "Web" search type. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">Google's documentation</a>.
+            Google AI Overviews and AI Mode: the Generative AI performance report in Google Search Console. Google writes that it "includes clicks and impressions" for AI Overviews and AI Mode (checked 14 December 2026). <a href="https://support.google.com/webmasters/answer/16984139" rel="noopener">Google's Search Console Help</a>.
           </li>
           <li>
-            Microsoft Copilot and Bing AI answers: the AI Performance report in Bing Webmaster Tools (public preview at the time of checking). <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/" rel="noopener">Microsoft's announcement</a>.
+            Microsoft Copilot and Bing AI answers: the AI Performance report in Bing Webmaster Tools. Microsoft defines Total Citations as "the total number of citations that are displayed as sources in AI-generated answers during the selected time frame" (checked 14 December 2026). <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/" rel="noopener">Microsoft's announcement</a>.
           </li>
           <li>Other assistants: no console. Your server logs show their crawlers by user-agent.</li>
           <li>
             One public 190-day test found no trace of Gemini, Perplexity or Grok in either console (M. Landwehr, 2026-11, <a href="https://x.com/MalteLandwehr/status/2119924404813512953" rel="noopener">post on X</a>). It is one test, not a rule.
           </li>
         </ul>
+        <p>
+          Each report counts what its vendor defines, for that vendor's own products. A figure from one report is not comparable with a figure from the other. The scan produces neither: AIPUSH does not connect to Search Console or Bing Webmaster Tools and does not read them.
+        </p>
 
         <h2 id="score-not-outcomes">What the score does not tell you</h2>
         <p>
@@ -89,6 +92,17 @@ export function Methodology() {
           <li>Sales from those visits: the conversion report of the same analytics, with the same filter.</li>
         </ul>
         <p>An answer that names you without a click leaves no visit, so these numbers undercount the effect.</p>
+
+        <h3 id="search-indexes">Search indexes and recommendations</h3>
+        <p>
+          The scan does not check whether your pages are in a search index, and it cannot tell whether an assistant will recommend your product. When an assistant searches the web, it finds only pages that are in the search index it uses. You can check your own pages (checked 10 December 2026):
+        </p>
+        <ul>
+          <li>
+            Google Search, AI Overviews and AI Mode: the URL Inspection tool in Google Search Console. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">Google's documentation</a>.
+          </li>
+        </ul>
+        <p>A page that is in the index can still go unnamed. The assistant chooses what to name, and the scan cannot see that choice.</p>
 
         <h2 id="crawler-access">Crawler access has two layers</h2>
         <p>

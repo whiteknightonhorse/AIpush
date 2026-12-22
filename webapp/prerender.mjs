@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const DIST = path.resolve(process.env.WEB_DIST || path.join(HERE, "dist"));
+const DIST = path.resolve(process.env.WEB_DIST || path.join(HERE, "dist-next"));
 const ORIGIN = "https://aipush.app";
 // dist/index.html stays the empty SPA template the server reuses for every non-prerendered route.
 const HOME_FILE = "index.prerendered.html";

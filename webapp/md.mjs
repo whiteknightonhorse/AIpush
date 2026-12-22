@@ -39,7 +39,7 @@ export function htmlToMarkdown(html) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const DIST = path.resolve(process.env.WEB_DIST || path.join(path.dirname(fileURLToPath(import.meta.url)), "dist"));
+  const DIST = path.resolve(process.env.WEB_DIST || path.join(path.dirname(fileURLToPath(import.meta.url)), "dist-next"));
   const routes = JSON.parse(fs.readFileSync(path.join(DIST, "prerendered-routes.json"), "utf8"));
   for (const r of routes) {
     const src = r === "/" ? "index.prerendered.html" : path.join(r, "index.html");

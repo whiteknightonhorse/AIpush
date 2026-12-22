@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const dist = process.env.WEB_DIST || fileURLToPath(new URL("../dist", import.meta.url));
+const dist = process.env.WEB_DIST || fileURLToPath(new URL("../dist-next", import.meta.url));
 const file = path.join(path.resolve(dist), "sitemap.xml");
 const today = new Date().toISOString().slice(0, 10);
 const xml = fs.readFileSync(file, "utf8");

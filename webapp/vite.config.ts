@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   envDir: "..",
   build: {
-    outDir: "dist",
+    outDir: "dist-next",
     emptyOutDir: true,
     sourcemap: false,
     chunkSizeWarningLimit: 1000,

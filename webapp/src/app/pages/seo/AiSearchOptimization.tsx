@@ -130,27 +130,8 @@ export function AiSearchOptimization() {
             AI search optimization is the practice of structuring your business content so that AI-powered search engines and assistants (including ChatGPT, Perplexity, Google AI Overviews, and Copilot) can discover, retrieve, and cite your pages when generating answers to user queries. It extends traditional SEO into the AI-generated answer layer where source selection replaces page ranking.
           </p>
           <p>
-            Search has fundamentally split. Traditional search engines serve ranked lists of links. AI-powered tools generate direct answers by selecting, synthesizing, and attributing information from multiple sources. Users increasingly rely on these AI tools for product research, service recommendations, and decision-making queries. If your business is not among the selected sources, you are invisible to this entire channel. At AIPUSH, our automated pipeline generates AI-optimized pages across businesses, and our data shows that businesses actively practicing AI search optimization see citation rates 3-5x higher than those relying on traditional SEO alone.
+            Search has fundamentally split. Traditional search engines serve ranked lists of links. AI-powered tools generate direct answers by selecting, synthesizing, and attributing information from multiple sources. Users ask these AI tools for product research, service recommendations, and decision-making queries. If your business is not among the selected sources, you are invisible to this entire channel.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>40%</div>
-              <div className="aipush-seo-stat-label">Of queries now touch AI answers</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>3–5x</div>
-              <div className="aipush-seo-stat-label">Citation boost with optimization</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Pages optimized daily</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>20</div>
-              <div className="aipush-seo-stat-label">Businesses served</div>
-            </div>
-          </div>
 
           <h2>How Do AI Search Engines Select Sources?</h2>
           <p>
@@ -181,7 +162,7 @@ export function AiSearchOptimization() {
             Content becomes citeable by AI Overviews when it provides a direct, specific answer to a query in the first 40-60 words of a section, uses structured HTML elements that enable clean extraction, and presents facts that the AI system can verify against other sources for consistency.
           </p>
           <p>
-            Google's AI Overviews and other generative search features favor content that follows the answer-first pattern. The model scans retrieved pages for passages that directly address the user's question. Sections that open with explicit answers are selected far more often than those that build up to an answer through narrative prose. Additionally, content with HTML lists and tables is extracted more cleanly than content presented as continuous paragraphs. Our analysis of AIPUSH-generated pages shows that pages using answer-first formatting with at least two HTML lists and one table achieve 60% higher citation rates in AI Overviews compared to narrative-only pages on the same topics.
+            Google's AI Overviews and other generative search features favor content that follows the answer-first pattern. The model scans retrieved pages for passages that directly address the user's question. Open each section with an explicit answer instead of building up to it through narrative prose. Additionally, content with HTML lists and tables is extracted more cleanly than content presented as continuous paragraphs.
           </p>
           <ul>
             <li>Front-load answers in the first 40-60 words of every section</li>
@@ -193,65 +174,18 @@ export function AiSearchOptimization() {
 
           <h2>How Does Content Clustering Improve AI Visibility?</h2>
           <p>
-            Content clustering improves AI visibility by creating a topical footprint that retrieval systems recognize as authoritative. When multiple pages on your site address different aspects of the same topic, each interlinked with descriptive anchor text, AI systems associate your domain with deep expertise in that area and select your pages as sources more frequently.
+            Content clustering improves AI visibility by creating a topical footprint that retrieval systems recognize as authoritative. When multiple pages on your site address different aspects of the same topic, each interlinked with descriptive anchor text, AI systems associate your domain with deep expertise in that area.
           </p>
           <p>
             A single page about your service may not be enough to establish authority. A cluster of 10-15 pages, each covering a different sub-question within your domain, creates compounding value. For a landscaping company, this might include pages on residential lawn care, commercial property maintenance, seasonal planting schedules, drought-resistant landscaping, irrigation system installation, and soil preparation techniques. Each page is independently retrievable and independently citable. Together, they build the topical density that makes models favor your domain when answering related queries. The cross-linking between cluster pages reinforces these topical relationships for both AI retrieval systems and traditional search engines. Understanding the broader framework of <Link to="/llm-seo">LLM SEO</Link> helps you design clusters that maximize this compounding effect.
           </p>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>First-party structured content</span><span>89%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "89%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Industry publications / reviews</span><span>72%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "72%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Wikipedia and knowledge bases</span><span>65%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "65%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Forums and community content</span><span>41%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "41%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Social media profiles</span><span>18%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "18%"}} />
-              </div>
-            </div>
-          </div>
-
-          <div className="aipush-seo-callout">
-            <p>First-party structured content is the dominant citation source for AI search engines. Businesses that publish 15+ topically clustered, answer-first pages on their own domain are cited 4x more frequently than businesses relying on third-party mentions alone.</p>
-          </div>
 
           <h2>What Technical Signals Boost AI Search Performance?</h2>
           <p>
             The technical signals that boost AI search performance include server-rendered HTML, Schema.org structured data markup, fast server response times, clean URL structures, proper heading hierarchy, and accessible robots.txt and XML sitemap configurations that allow AI crawlers unrestricted access to content pages.
           </p>
           <p>
-            Server-side rendering is the most critical technical requirement. AI crawlers typically do not execute JavaScript, so content that loads via client-side frameworks is invisible to retrieval systems. Beyond rendering, Schema.org markup provides machine-readable entity definitions that improve query matching accuracy. Article schema tells retrieval systems what a page is about. Organization and LocalBusiness schemas define your entity. Product schemas describe your offerings with structured attributes. Pages with complete structured data receive 40% more retrieval hits in our AIPUSH analysis. Additionally, ensure your server responds within 2 seconds, your robots.txt allows major AI crawlers, and your XML sitemap includes all content pages. These technical foundations enable everything else in your <Link to="/how-to-rank-in-chatgpt">ChatGPT ranking</Link> strategy.
+            Server-side rendering is the most critical technical requirement. AI crawlers typically do not execute JavaScript, so content that loads via client-side frameworks is invisible to retrieval systems. Beyond rendering, Schema.org markup provides machine-readable entity definitions that improve query matching accuracy. Article schema tells retrieval systems what a page is about. Organization and LocalBusiness schemas define your entity. Product schemas describe your offerings with structured attributes. Additionally, ensure your server responds within 2 seconds, your robots.txt allows major AI crawlers, and your XML sitemap includes all content pages. These technical foundations enable everything else in your <Link to="/how-to-rank-in-chatgpt">ChatGPT ranking</Link> strategy.
           </p>
           <ol>
             <li>Implement server-side rendering or pre-rendering for all content pages</li>
@@ -267,7 +201,7 @@ export function AiSearchOptimization() {
             Building an AI search optimization strategy requires auditing your current AI readiness, identifying target queries, creating structured answer pages, implementing schema markup, building content clusters, and establishing a consistent publishing cadence to expand your retrieval footprint over time.
           </p>
           <p>
-            The strategy is iterative. Start by testing whether your current pages are AI-readable by fetching them without JavaScript. Identify the highest-value queries your customers ask AI assistants and create dedicated answer pages for each. Build these pages into topical clusters interlinked with descriptive anchor text. Implement structured data across your site. Then scale by publishing 5-20 new answer pages weekly, each targeting a distinct query within your clusters. Platforms like AIPUSH automate this entire workflow, generating 20 Per day, all-inclusive per client with built-in audit gates for content quality, schema completeness, and uniqueness verification. To understand how this content gets discovered by AI systems, explore the mechanics of <Link to="/how-to-appear-in-ai-answers">appearing in AI-generated answers</Link> and <Link to="/optimize-website-for-ai">technical website optimization for AI</Link>. For understanding where you stand relative to competitors, start with a <Link to="/competitive-intelligence-report">competitive intelligence report</Link>.
+            The strategy is iterative. Start by testing whether your current pages are AI-readable by fetching them without JavaScript. Identify the highest-value queries your customers ask AI assistants and create dedicated answer pages for each. Build these pages into topical clusters interlinked with descriptive anchor text. Implement structured data across your site. Then scale by publishing 5-20 new answer pages weekly, each targeting a distinct query within your clusters. To understand how this content gets discovered by AI systems, explore the mechanics of <Link to="/how-to-appear-in-ai-answers">appearing in AI-generated answers</Link> and <Link to="/optimize-website-for-ai">technical website optimization for AI</Link>. For understanding where you stand relative to competitors, start with a <Link to="/competitive-intelligence-report">competitive intelligence report</Link>.
           </p>
 
           <h2>Frequently Asked Questions</h2>
@@ -279,21 +213,21 @@ export function AiSearchOptimization() {
             <p>Optimize for the content signals rather than specific platforms. Answer-first structure, Schema.org markup, and server-rendered HTML work across ChatGPT, Perplexity, Google AI Overviews, Microsoft Copilot, and other AI search tools. These platforms all use similar retrieval-synthesis pipelines. Content that passes one system's source selection generally performs well across all of them.</p>
 
             <h3>How quickly does AI search optimization show results?</h3>
-            <p>Retrieval-augmented systems can surface new content within days of publication. Most businesses see initial citations within 4-8 weeks of implementing structured, answer-first content. Results compound over time as more pages build topical authority. Businesses publishing 15+ pages see significantly higher citation rates than those with fewer than 5.</p>
+            <p>Retrieval-augmented systems can surface new content within days of publication. Results compound over time as more pages build topical authority.</p>
 
             <h3>Can small businesses compete in AI search?</h3>
-            <p>Yes. AI search does not favor large brands by default. It favors businesses with clear, specific, well-structured content. A small local electrician with 20 detailed service pages can outperform a national franchise with a single generic services page in location-specific AI recommendations. The barrier is content quality, not budget or brand size.</p>
+            <p>Yes. AI search does not favor large brands by default. It favors businesses with clear, specific, well-structured content. The barrier is content quality, not budget or brand size.</p>
           </div>
 
           <h2>Is AI Search Optimization Essential for Every Business?</h2>
           <p>
-            AI search optimization is essential for any business whose customers use AI assistants for research, recommendations, or decision-making — which, by 2026, includes the majority of internet users. The share of discovery queries flowing through AI-powered channels continues to grow, and businesses that fail to optimize for AI source selection will see a compounding loss of visibility as user behavior shifts away from traditional search-and-click patterns. The structural investments required for AI search optimization also improve traditional search performance, making this a strategy with no downside.
+            AI search optimization is essential for any business whose customers use AI assistants for research, recommendations, or decision-making. The structural investments required for AI search optimization also improve traditional search performance, making this a strategy with no downside.
           </p>
           <p>
-            Ready to automate your AI search optimization? <Link to="/login">Start with AIPUSH</Link> and let our pipeline generate AI-ready content for your business at scale. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/chatgpt-indexing">how ChatGPT indexes content</Link>, <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, and what an <Link to="/ai-seo-consultant">AI SEO consultant</Link> can do for your visibility strategy.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/chatgpt-indexing">how ChatGPT indexes content</Link>, <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, and what an <Link to="/ai-seo-consultant">AI SEO consultant</Link> can do for your visibility strategy.
           </p>
 
-          <InlineSignup pageSlug="ai-search-optimization" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="ai-search-optimization" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/answer-engine-optimization-guide">Answer Engine Optimization</Link>

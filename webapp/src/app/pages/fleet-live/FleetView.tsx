@@ -129,11 +129,11 @@ export function FleetView({ model, stream, ageS, nowMs, freshIds, children }: Vi
   const rows = m.events.slice(0, stream ? 5 : 16);
   const byId = new Map(m.projects.map((p) => [p.id, p]));
   const stats: Array<[string, React.ReactNode, string?]> = [
-    [S.stats.projects, <>{model ? working : DASH}<small>/{model ? n : DASH}</small></>],
+    [S.stats.projects, model ? <>{working}<small>/{n}</small></> : DASH],
     [S.stats.flight, model ? flight : DASH],
     [S.stats.accepted, model ? accepted : DASH],
     [S.stats.events, model ? events24 : DASH],
-    [S.stats.watchers, <>{W ? W.ok : DASH}<small>/{W ? W.total : DASH}</small></>, W && W.late ? fill(S.stats.late, { n: W.late }) : ""],
+    [S.stats.watchers, W ? <>{W.ok}<small>/{W.total}</small></> : DASH, W && W.late ? fill(S.stats.late, { n: W.late }) : ""],
     [S.stats.age, ageS === null ? DASH : fmtAge(ageS)],
   ];
 

@@ -130,27 +130,8 @@ export function OptimizeWebsiteForAi() {
             Optimizing a website for AI means ensuring that your content is technically accessible, semantically structured, and factually explicit enough for AI retrieval systems and language models to find, understand, and cite your business in their generated responses. It covers both the technical infrastructure of your site and the way you present information.
           </p>
           <p>
-            Most modern websites are built for human consumption: visually rich, interactive, and designed around engagement metrics. AI systems process your site entirely differently. They fetch raw HTML, parse text content, evaluate semantic structure, and extract facts without seeing your visual design or executing your JavaScript. At AIPUSH, we generate AI-optimized pages daily, each engineered from the ground up for AI readability. Our experience shows that the gap between AI-optimized and non-optimized sites is substantial. Businesses that optimize their website for AI see 3-5x more frequent citations in AI-generated responses compared to those that rely on traditional web design alone.
+            Most modern websites are built for human consumption: visually rich, interactive, and designed around engagement metrics. AI systems process your site entirely differently. They fetch raw HTML, parse text content, evaluate semantic structure, and extract facts without seeing your visual design or executing your JavaScript. The gap between AI-optimized and non-optimized sites is substantial.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>3–5x</div>
-              <div className="aipush-seo-stat-label">More AI citations</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>20</div>
-              <div className="aipush-seo-stat-label">Active clients</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>100%</div>
-              <div className="aipush-seo-stat-label">Server-rendered HTML</div>
-            </div>
-          </div>
 
           <h2>How Do AI Systems Crawl and Process Web Content?</h2>
           <p>
@@ -215,7 +196,7 @@ export function OptimizeWebsiteForAi() {
             Schema.org markup in JSON-LD format provides machine-readable entity definitions that help AI systems classify your content and match it to relevant queries. The most impactful schema types for AI visibility are Article, Organization, LocalBusiness, Product, Service, and BreadcrumbList, each serving a distinct role in how AI systems interpret your pages.
           </p>
           <p>
-            Article schema tells AI systems that a page is informational content with a specific author, publication date, and topic. Organization and LocalBusiness schemas define your business entity with structured attributes like name, address, service area, and contact information. Product and Service schemas describe your offerings with pricing, availability, and feature details. BreadcrumbList schema provides navigational context that helps AI systems understand how pages relate to each other within your site hierarchy. Our analysis at AIPUSH shows pages with complete structured data receive 40% more retrieval hits than equivalent pages without markup, a direct measurement from our automated <Link to="/llm-seo">LLM SEO</Link> pipeline.
+            Article schema tells AI systems that a page is informational content with a specific author, publication date, and topic. Organization and LocalBusiness schemas define your business entity with structured attributes like name, address, service area, and contact information. Product and Service schemas describe your offerings with pricing, availability, and feature details. BreadcrumbList schema provides navigational context that helps AI systems understand how pages relate to each other within your site hierarchy.
           </p>
           <ul>
             <li>Article schema: author, date, headline, description for content pages</li>
@@ -252,7 +233,7 @@ export function OptimizeWebsiteForAi() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Scale with publishing</h3>
-              <p className="aipush-seo-timeline-text">Establish a regular publishing cadence targeting new queries in your domain. AIPUSH automates this with 20 AI-optimized pages per day per client, each built to pass our audit gate for factual density, content structure, and schema completeness.</p>
+              <p className="aipush-seo-timeline-text">Establish a regular publishing cadence targeting new queries in your domain.</p>
             </div>
           </div>
 
@@ -268,7 +249,7 @@ export function OptimizeWebsiteForAi() {
             <p>Fetch your pages using curl without following JavaScript redirects. If the core content appears in the HTML response, your site is AI-readable. If you see only script tags and empty div containers, your content is invisible to AI crawlers. Test your most important pages first: homepage, service pages, and pricing pages.</p>
 
             <h3>Does AI optimization work for e-commerce sites?</h3>
-            <p>Yes. E-commerce sites benefit significantly from Product schema, structured pricing data, and category-specific content pages. AI assistants frequently receive product recommendation queries, and sites with explicit product attributes in server-rendered HTML are selected as sources more often than those using only JavaScript-rendered product listings.</p>
+            <p>Yes. E-commerce sites should add Product schema, structured pricing data, and category-specific content pages. AI assistants receive product recommendation queries, so put explicit product attributes in server-rendered HTML rather than only in JavaScript-rendered product listings.</p>
 
             <h3>How often should I update optimized pages?</h3>
             <p>Review and update core pages quarterly. Add new content pages weekly or daily for maximum <Link to="/ai-search-optimization">AI search optimization</Link> impact. Freshness is a retrieval signal — consistently publishing new, relevant content keeps your site within the active retrieval window of AI systems.</p>
@@ -276,13 +257,13 @@ export function OptimizeWebsiteForAi() {
 
           <h2>Does AI Optimization Conflict with Traditional SEO?</h2>
           <p>
-            AI optimization and traditional SEO are complementary strategies that share significant overlap. Clear heading hierarchy, fast page loads, structured data, and high-quality content benefit both Google rankings and AI source selection. The only meaningful difference is emphasis: AI optimization requires stricter adherence to server-rendered content and explicit factual statements, while traditional SEO allows more flexibility in content presentation. Businesses that optimize their website for AI while maintaining traditional SEO best practices capture visibility across both channels, which is essential as user behavior increasingly splits between traditional search and AI-assisted discovery.
+            AI optimization and traditional SEO are complementary strategies that share significant overlap. Clear heading hierarchy, fast page loads, structured data, and high-quality content benefit both Google rankings and AI source selection. The only meaningful difference is emphasis: AI optimization requires stricter adherence to server-rendered content and explicit factual statements, while traditional SEO allows more flexibility in content presentation. Businesses that optimize their website for AI while maintaining traditional SEO best practices capture visibility across both channels.
           </p>
           <p>
-            Ready to automate your AI optimization? <Link to="/login">Start with AIPUSH</Link> and let our system generate AI-ready pages for your business at scale. Explore our guides on <Link to="/how-to-appear-in-ai-answers">appearing in AI answers</Link> and <Link to="/chatgpt-indexing">how ChatGPT discovers content</Link> for additional strategies.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/how-to-appear-in-ai-answers">appearing in AI answers</Link> and <Link to="/chatgpt-indexing">how ChatGPT discovers content</Link> for additional strategies.
           </p>
 
-          <InlineSignup pageSlug="optimize-website-for-ai" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="optimize-website-for-ai" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-citation-optimization-guide">AI Citation Optimization</Link>

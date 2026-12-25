@@ -127,30 +127,11 @@ export function HowToAppearInAiAnswers() {
         <article className="aipush-seo-content">
           <h2>What Are AI-Generated Answers and Why Do They Matter?</h2>
           <p>
-            AI-generated answers are synthesized responses produced by AI assistants like ChatGPT, Perplexity, and Google AI Overviews that directly answer user questions by selecting, combining, and attributing information from multiple sources. They matter because users increasingly treat these responses as trusted recommendations, bypassing traditional search results entirely.
+            AI-generated answers are synthesized responses produced by AI assistants like ChatGPT, Perplexity, and Google AI Overviews that directly answer user questions by selecting, combining, and attributing information from multiple sources. They matter because users can act on these responses without opening a list of search results.
           </p>
           <p>
-            Unlike traditional search that presents a ranked list of links for users to evaluate, AI answer engines do the evaluation themselves. They read available sources, assess relevance and reliability, and compose a curated response. The business that appears in that response receives the equivalent of a top search ranking, but with an added trust advantage: users treat the AI's selection as a vetted recommendation. At AIPUSH, where we generate AI-optimized pages across client sites, our data shows that AI referral traffic converts at rates 2-4x higher than traditional organic search because users arrive with higher trust and clearer purchase intent.
+            Unlike traditional search that presents a ranked list of links for users to evaluate, AI answer engines do the evaluation themselves. They read available sources, assess relevance and reliability, and compose a curated response.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Pages optimized daily</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>2–4x</div>
-              <div className="aipush-seo-stat-label">Higher conversion from AI traffic</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>20</div>
-              <div className="aipush-seo-stat-label">Active clients</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>40%</div>
-              <div className="aipush-seo-stat-label">Of queries now touch AI answers</div>
-            </div>
-          </div>
 
           <h2>How Do AI Systems Select Sources for Their Answers?</h2>
           <p>
@@ -181,7 +162,7 @@ export function HowToAppearInAiAnswers() {
             The content format that works best for AI answers is the atomic answer block: a self-contained section with a question-form heading, a direct 40-60 word answer paragraph, and supporting details with specific data. Each section should be independently citable without requiring context from the rest of the page.
           </p>
           <p>
-            This format works because AI models can cite any section of your page independently. When a user asks "What is the best CRM for a 5-person team?" the model does not need to read your entire 2,000-word article. It needs one section that directly answers that specific question with specific product names, capabilities, and pricing. Pages structured as collections of atomic answer blocks serve multiple queries simultaneously. Each H2 section targets a different sub-question, and each can be extracted and cited independently. Our data shows this format achieves 60% higher citation rates than narrative-style content on equivalent topics.
+            This format works because AI models can cite any section of your page independently. When a user asks "What is the best CRM for a 5-person team?" the model does not need to read your entire 2,000-word article. It needs one section that directly answers that specific question with specific product names, capabilities, and pricing. Pages structured as collections of atomic answer blocks serve multiple queries simultaneously. Each H2 section targets a different sub-question, and each can be extracted and cited independently.
           </p>
           <ul>
             <li>Use question-form H2 headings matching how users query AI assistants</li>
@@ -193,22 +174,22 @@ export function HowToAppearInAiAnswers() {
 
           <h2>How Does the Answer-First Structure Improve AI Visibility?</h2>
           <p>
-            The answer-first structure improves AI visibility by placing the most citable information at the exact location where AI models look first: the opening paragraph of each section. Models scan retrieved content top-down within each section, and content that front-loads the answer is selected as a citation source far more frequently than content that builds up to an answer through context-setting prose.
+            The answer-first structure improves AI visibility by placing the most citable information at the exact location where AI models look first: the opening paragraph of each section. Models scan retrieved content top-down within each section, so front-load the answer instead of building up to it through context-setting prose.
           </p>
           <p>
             Consider the difference between two approaches. Approach A opens with: "In today's rapidly evolving digital world, businesses need to understand how AI systems work before they can optimize for them." This tells the model nothing citable. Approach B opens with: "AI search optimization works by structuring content so that language models can retrieve, understand, and cite it when answering user queries." This is a direct, citable definition that the model can extract and present immediately. The answer-first structure ensures that every section of your page is a potential citation source, multiplying the number of queries your page can serve. This approach is foundational to both <Link to="/ai-search-optimization">AI search optimization</Link> and <Link to="/optimize-website-for-ai">technical website optimization for AI</Link>.
           </p>
 
           <div className="aipush-seo-callout">
-            <p>Pages using answer-first formatting across all sections achieve 60% higher AI citation rates than narrative-style pages. The model reads top-down within each section — if the answer is not in the first paragraph, it may never be extracted.</p>
+            <p>The model reads top-down within each section — if the answer is not in the first paragraph, it may never be extracted.</p>
           </div>
 
           <h2>What Role Do Structured Data and Schema Play?</h2>
           <p>
-            Structured data and Schema.org markup provide machine-readable entity definitions that help AI retrieval systems classify your content, match it to relevant queries, and assess its reliability. Pages with comprehensive schema markup are indexed more accurately and matched to user queries more frequently than pages relying on unstructured text alone.
+            Structured data and Schema.org markup provide machine-readable entity definitions that help AI retrieval systems classify your content, match it to relevant queries, and assess its reliability. Add comprehensive schema markup instead of relying on unstructured text alone.
           </p>
           <p>
-            The most impactful schema types for appearing in AI answers are Article (with headline, author, date, and description), Organization or LocalBusiness (with entity details), and BreadcrumbList (with navigation context). Article schema tells retrieval systems that your page is authoritative content with a known author and publication date. Organization schema defines your business entity in machine-readable terms. Our AIPUSH pipeline data shows pages with complete structured data receive 40% more retrieval hits, and pages with schema markup are 3x more likely to earn AI citations compared to equivalent pages without markup.
+            The most impactful schema types for appearing in AI answers are Article (with headline, author, date, and description), Organization or LocalBusiness (with entity details), and BreadcrumbList (with navigation context). Article schema tells retrieval systems that your page is authoritative content with a known author and publication date. Organization schema defines your business entity in machine-readable terms.
           </p>
           <ol>
             <li>Add Article JSON-LD with headline, description, author, and dates to every content page</li>
@@ -217,49 +198,6 @@ export function HowToAppearInAiAnswers() {
             <li>Use Product or Service schema on offering pages with pricing</li>
             <li>Validate all markup with Schema.org testing tools before publishing</li>
           </ol>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Pages with full schema markup</span><span>82%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "82%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Pages with answer-first format</span><span>76%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "76%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Pages with HTML lists and tables</span><span>68%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "68%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Narrative-only content pages</span><span>31%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "31%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>JavaScript-rendered-only pages</span><span>12%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "12%"}} />
-              </div>
-            </div>
-          </div>
 
           <h2>How Do You Optimize Content for AI Answers Step by Step?</h2>
           <p>
@@ -289,14 +227,14 @@ export function HowToAppearInAiAnswers() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Scale with automated publishing</h3>
-              <p className="aipush-seo-timeline-text">Establish a publishing cadence of 5-20 pages per week. Each page targets a distinct query with genuine depth. AIPUSH automates this with 20 AI-optimized pages per day per client, each passing audit gates for uniqueness, content quality, and schema completeness.</p>
+              <p className="aipush-seo-timeline-text">Establish a publishing cadence of 5-20 pages per week. Each page targets a distinct query with genuine depth.</p>
             </div>
           </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>How long does it take to start appearing in AI answers?</h3>
-            <p>Most businesses begin appearing in AI answers within 4-8 weeks of implementing structured, answer-first content. Retrieval-augmented systems can surface new content within days of publication. The compounding effect of topical authority means citation frequency increases over time as more pages reinforce your domain expertise.</p>
+            <p>Retrieval-augmented systems can surface new content within days of publication. Keep publishing pages on the same topic so that each one reinforces your domain expertise.</p>
 
             <h3>Do I need to optimize separately for each AI platform?</h3>
             <p>No. The fundamental content signals (answer-first structure, semantic HTML, structured data, and server-rendered content) work across ChatGPT, Perplexity, Google AI Overviews, and Microsoft Copilot. These platforms use similar retrieval-synthesis pipelines. Content optimized for one generally performs well across all of them.</p>
@@ -305,21 +243,21 @@ export function HowToAppearInAiAnswers() {
             <p>AI-generated answers do not currently include paid placements in the same way that search results do. Source selection is based entirely on content quality, relevance, and structural signals. The only way to consistently appear in AI answers is through well-structured, factual content published on your own domain and corroborated by third-party sources.</p>
 
             <h3>Does appearing in AI answers reduce my website traffic?</h3>
-            <p>Not necessarily. While some users may get their answer directly from the AI response, many verify AI recommendations by visiting the cited source. Our AIPUSH client data shows that AI-referred visitors have higher engagement and conversion rates than average organic traffic because they arrive with higher trust and clearer intent. The net effect on business outcomes is typically positive.</p>
+            <p>Not necessarily. While some users may get their answer directly from the AI response, many verify AI recommendations by visiting the cited source.</p>
 
             <h3>What is the minimum content needed to appear in AI answers?</h3>
-            <p>There is no fixed minimum, but our data shows that pages with 1,500+ words, 6-8 structured sections, and at least one HTML table or list achieve significantly higher citation rates. Businesses with 15+ topic-specific pages see compounding citation frequency as their topical authority builds. Quality and structure matter more than raw volume.</p>
+            <p>There is no fixed minimum. Quality and structure matter more than raw volume.</p>
           </div>
 
           <h2>Should You Prioritize AI Answers Over Traditional Rankings?</h2>
           <p>
-            AI answers and traditional rankings are complementary channels, not competing priorities. The structural investments required to appear in AI answers (clear heading hierarchy, answer-first formatting, structured data, server-rendered HTML) also improve traditional Google rankings. Businesses that optimize for both channels simultaneously capture the broadest possible audience as user behavior continues to split between traditional search and AI-assisted discovery. The key insight is that appearing in AI answers requires no trade-off with traditional SEO: the same content best practices serve both channels.
+            AI answers and traditional rankings are complementary channels, not competing priorities. The structural investments required to appear in AI answers (clear heading hierarchy, answer-first formatting, structured data, server-rendered HTML) also improve traditional Google rankings. Businesses that optimize for both channels simultaneously reach the users of both. The key insight is that appearing in AI answers requires no trade-off with traditional SEO: the same content best practices serve both channels.
           </p>
           <p>
-            Ready to automate your AI answer visibility? <Link to="/login">Start with AIPUSH</Link> and let our system generate optimized, answer-ready pages for your business at scale. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/llm-seo">LLM SEO strategy</Link>, and <Link to="/chatgpt-indexing">how ChatGPT discovers and indexes content</Link> for the complete framework.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/llm-seo">LLM SEO strategy</Link>, and <Link to="/chatgpt-indexing">how ChatGPT discovers and indexes content</Link> for the complete framework.
           </p>
 
-          <InlineSignup pageSlug="how-to-appear-in-ai-answers" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="how-to-appear-in-ai-answers" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/answer-engine-optimization-guide">Answer Engine Optimization</Link>

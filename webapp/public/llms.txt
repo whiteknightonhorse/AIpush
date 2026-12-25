@@ -10,7 +10,7 @@ AIPUSH reads your site (files, headers, markup); it does not sign up, buy or sub
 
 The score measures readiness. It does not measure citations, visits or revenue.
 
-Each result carries `access` (ok or blocked): when our request for the home page is refused, `access` is blocked, the score is null and every check is not_measured (https://aipush.app/methodology#scanner-refused).
+Each result carries `access` (ok, blocked or unreachable): when our request for the home page is refused, `access` is blocked; when it gets no response, `access` is unreachable; in both cases the score is null and every check is not_measured (https://aipush.app/methodology#scanner-refused).
 
 The catalog (version 2) has 43 checks in six categories; 32 are scored and the rest are informational. Check ids:
 

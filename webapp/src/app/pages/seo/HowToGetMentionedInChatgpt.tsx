@@ -129,28 +129,6 @@ export function HowToGetMentionedInChatgpt() {
           <p>
             Getting mentioned in ChatGPT means your brand name, product, or service appears directly in the model's response when users ask for recommendations, comparisons, or advice in your industry. Unlike search engine listings, a ChatGPT mention carries implicit endorsement because the model has selected your business as relevant and trustworthy enough to cite.
           </p>
-          <p>
-            The value of these mentions is substantial. Users who receive brand recommendations from AI assistants treat them with higher trust than search results because the AI has already filtered and evaluated options on their behalf. At AIPUSH, where we generate AI-optimized pages daily for businesses, we have observed that brands appearing consistently in AI responses see measurable traffic increases from users who verify AI recommendations by visiting the cited websites directly. The gap between mentioned and unmentioned businesses is widening as more users adopt AI assistants for purchase decisions.
-          </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>20</div>
-              <div className="aipush-seo-stat-label">Brands optimized</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Pages daily</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>78%</div>
-              <div className="aipush-seo-stat-label">Trust AI recommendations</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>4.2x</div>
-              <div className="aipush-seo-stat-label">Higher conversion from AI referrals</div>
-            </div>
-          </div>
 
           <h2>How Does ChatGPT Decide Which Brands to Mention?</h2>
           <p>
@@ -160,55 +138,12 @@ export function HowToGetMentionedInChatgpt() {
             The model evaluates whether it can make a confident, specific claim about your business. If your website says "We help businesses grow" without specifics, the model has nothing to cite. If your content states "We provide same-day commercial HVAC repair in the Dallas-Fort Worth metro, covering systems from 2-ton residential units to 50-ton commercial rooftop units, with pricing starting at $149 for diagnostics," the model can match this to a wide range of user queries with confidence. This specificity is what separates businesses that get mentioned in ChatGPT from those that remain invisible.
           </p>
 
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Content specificity</span><span>92%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "92%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Cross-source consistency</span><span>85%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "85%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Topical page volume</span><span>78%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "78%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Schema markup presence</span><span>64%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "64%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Third-party citations</span><span>58%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "58%"}} />
-              </div>
-            </div>
-          </div>
-
           <h2>What Content Earns Brand Mentions in AI Responses?</h2>
           <p>
             Content that earns brand mentions follows a specific pattern: it states facts explicitly, targets decision-intent queries, and provides enough detail for the model to relay your offering with precision. Marketing language and brand storytelling, while valuable for human audiences, contribute almost nothing to AI citation eligibility.
           </p>
           <p>
-            The most effective content types for earning mentions include decision-intent pages that directly answer questions like "What is the best CRM for a 5-person team?" or "Which accounting tool integrates with Stripe?" These pages must name your business explicitly alongside the specific capabilities, pricing, and use cases that match the query intent. Product comparison pages, detailed service descriptions with pricing, and location-specific capability pages all generate high citation rates.
+            The most effective content types for earning mentions include decision-intent pages that directly answer questions like "What is the best CRM for a 5-person team?" or "Which accounting tool integrates with Stripe?" These pages must name your business explicitly alongside the specific capabilities, pricing, and use cases that match the query intent.
           </p>
           <ul>
             <li>Decision-intent pages targeting specific "best," "top," or "which" queries in your category</li>
@@ -220,10 +155,10 @@ export function HowToGetMentionedInChatgpt() {
 
           <h2>How Do Structured Data and Schema Affect AI Mentions?</h2>
           <p>
-            Structured data acts as a machine-readable summary of your business that AI retrieval systems use to classify and match your content to user queries. Pages with Schema.org markup provide explicit entity definitions that models process more efficiently than unstructured text, leading to higher inclusion rates in AI-generated responses.
+            Structured data acts as a machine-readable summary of your business that AI retrieval systems use to classify and match your content to user queries. Pages with Schema.org markup provide explicit entity definitions that models process more efficiently than unstructured text.
           </p>
           <p>
-            The most impactful schema types for brand mentions include Organization, LocalBusiness, Product, and Service schemas. These provide direct machine-readable signals about your business identity, offerings, and service parameters. A LocalBusiness schema specifying your name, address, service area, business hours, and price range gives the model a structured summary it can reference without parsing paragraphs of prose. Our analysis of AIPUSH client sites shows that pages with complete structured data markup achieve 40% higher retrieval rates compared to equivalent pages without schema, directly translating to more frequent brand mentions in AI responses.
+            The most impactful schema types for brand mentions include Organization, LocalBusiness, Product, and Service schemas. These provide direct machine-readable signals about your business identity, offerings, and service parameters. A LocalBusiness schema specifying your name, address, service area, business hours, and price range gives the model a structured summary it can reference without parsing paragraphs of prose.
           </p>
           <ol>
             <li>Implement Organization schema on your homepage with name, URL, and contact info</li>
@@ -247,7 +182,7 @@ export function HowToGetMentionedInChatgpt() {
 
           <h2>How Do You Build a ChatGPT Brand Mention Strategy?</h2>
           <p>
-            A ChatGPT brand mention strategy combines content architecture, structured data implementation, and cross-source consistency into a systematic plan that increases your citation frequency over time. The process starts with auditing your current brand presence and building from there.
+            A ChatGPT brand mention strategy combines content architecture, structured data implementation, and cross-source consistency into a systematic plan for earning citations. The process starts with auditing your current brand presence and building from there.
           </p>
           <div className="aipush-seo-timeline">
             <div className="aipush-seo-timeline-step">
@@ -270,37 +205,32 @@ export function HowToGetMentionedInChatgpt() {
               <h3 className="aipush-seo-timeline-title">Build third-party citations</h3>
               <p className="aipush-seo-timeline-text">Pursue mentions on review platforms, industry publications, and partner websites. Ensure these mentions describe your business consistently with your own site. Focus on substantive mentions over directory listings.</p>
             </div>
-            <div className="aipush-seo-timeline-step">
-              <div className="aipush-seo-timeline-badge">5</div>
-              <h3 className="aipush-seo-timeline-title">Scale with automated publishing</h3>
-              <p className="aipush-seo-timeline-text">Use AIPUSH or similar platforms to maintain a steady publishing cadence. Our system generates 20 pages daily per client, each targeting a distinct query and containing structured, answer-first content optimized for AI retrieval.</p>
-            </div>
           </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>How long does it take for my brand to appear in ChatGPT?</h3>
-            <p>Retrieval-augmented systems can surface new content within days of publication. Training data inclusion takes longer, typically aligning with model update cycles. Most businesses using structured content strategies see initial mentions within 4-8 weeks, with citation frequency increasing as more pages are published and cross-source consistency improves.</p>
+            <p>Retrieval-augmented systems can surface new content within days of publication. Training data inclusion takes longer, typically aligning with model update cycles.</p>
 
             <h3>Can small businesses get mentioned in ChatGPT alongside larger competitors?</h3>
-            <p>Yes. ChatGPT does not favor businesses by size. It favors businesses with clear, specific, well-structured content. A small local plumber with 20 detailed service pages can outperform a national chain with a single generic services page in location-specific AI recommendations. Specificity and topical depth matter more than brand recognition.</p>
+            <p>Yes. ChatGPT does not favor businesses by size. It favors businesses with clear, specific, well-structured content. Specificity and topical depth matter more than brand recognition.</p>
 
             <h3>Does negative content about my brand affect ChatGPT mentions?</h3>
             <p>Negative content can influence how ChatGPT describes your brand. The model synthesizes information from all available sources. If negative reviews or press coverage are prominent and specific, the model may include caveats or omit your brand from positive recommendations. Maintaining a strong volume of positive, factual content helps outweigh negative signals.</p>
 
             <h3>Should I mention competitor brands on my pages to get mentioned alongside them?</h3>
-            <p>Comparison pages that name competitors can be effective when done honestly. A page titled "AIPUSH vs. Competitor X: Feature Comparison" gives the model structured comparison data. Avoid disparaging competitors. Focus on factual feature and pricing differences. Models favor balanced, specific comparisons over promotional content.</p>
+            <p>Comparison pages that name competitors can be effective when done honestly. A page titled "Your Product vs. Competitor X: Feature Comparison" gives the model structured comparison data. Avoid disparaging competitors. Focus on factual feature and pricing differences. Models favor balanced, specific comparisons over promotional content.</p>
           </div>
 
           <h2>Can Every Business Get Mentioned in ChatGPT?</h2>
           <p>
-            Any business that publishes structured, specific content targeting the queries its customers ask AI assistants can earn mentions in ChatGPT. There is no minimum business size, no required domain authority, and no paid placement system. The barrier to getting mentioned in ChatGPT is content quality and consistency, not budget or brand recognition. Businesses that invest in clear, factual, well-structured content across their topic area will see increasing citation frequency over time as models encounter and learn from their content.
+            Any business that publishes structured, specific content targeting the queries its customers ask AI assistants can earn mentions in ChatGPT. There is no minimum business size, no required domain authority, and no paid placement system. The barrier to getting mentioned in ChatGPT is content quality and consistency, not budget or brand recognition. Invest in clear, factual, well-structured content across your topic area.
           </p>
           <p>
-            Ready to automate your AI visibility? <Link to="/login">Start with AIPUSH</Link> and let our system generate optimized pages that earn consistent AI mentions for your brand. Learn more about how <Link to="/chatgpt-indexing">AI retrieval pipelines discover and process your content</Link> and explore the broader discipline of <Link to="/llm-seo">LLM SEO</Link> for a complete strategy framework.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Learn more about how <Link to="/chatgpt-indexing">AI retrieval pipelines discover and process your content</Link> and explore the broader discipline of <Link to="/llm-seo">LLM SEO</Link> for a complete strategy framework.
           </p>
 
-          <InlineSignup pageSlug="how-to-get-mentioned-in-chatgpt" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="how-to-get-mentioned-in-chatgpt" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/how-to-rank-in-chatgpt">How to Rank in ChatGPT</Link>

@@ -130,27 +130,8 @@ export function AiSeoServices() {
             AI SEO services are specialized offerings that help businesses gain visibility in AI-powered search platforms — ChatGPT, Perplexity, Google AI Overviews, Microsoft Copilot, and similar tools that generate answers rather than link lists. These services focus on making your content retrievable and citeable by large language models, which is a fundamentally different challenge from ranking on a traditional search results page.
           </p>
           <p>
-            The core difference is what you are optimizing for. Traditional SEO targets position on a ranked page. AI SEO targets source selection inside a generated answer. When someone asks ChatGPT "What is the best plumber near me?" or Perplexity "Compare CRM tools for small businesses," the AI pulls content from pages it considers authoritative, specific, and well-structured. If your business does not appear in that retrieval set, you are invisible to the growing share of users who rely on AI assistants for research and purchasing decisions. At AIPUSH, we generate AI-optimized pages across businesses, and our data shows that businesses investing in dedicated AI visibility work see measurable citation increases within 4-8 weeks.
+            The core difference is what you are optimizing for. Traditional SEO targets position on a ranked page. AI SEO targets source selection inside a generated answer. When someone asks ChatGPT "What is the best plumber near me?" or Perplexity "Compare CRM tools for small businesses," the AI pulls content from pages it considers authoritative, specific, and well-structured. If your business does not appear in that retrieval set, you are invisible to the users who rely on AI assistants for research and purchasing decisions.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>4–8 wks</div>
-              <div className="aipush-seo-stat-label">Time to first citations</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>$79.99</div>
-              <div className="aipush-seo-stat-label">AIPUSH monthly cost</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>20</div>
-              <div className="aipush-seo-stat-label">Active businesses</div>
-            </div>
-          </div>
 
           <h2>What Should AI SEO Services Actually Deliver?</h2>
           <p>
@@ -186,14 +167,9 @@ export function AiSeoServices() {
                 <tr><td>Content format</td><td>Keyword-rich, narrative copy</td><td>Answer-first, fact-dense, structured HTML</td></tr>
                 <tr><td>Key technical signal</td><td>Backlinks, domain authority</td><td>Schema markup, server-rendered HTML, factual density</td></tr>
                 <tr><td>Measurement</td><td>Keyword rankings, organic traffic</td><td>AI citation frequency, retrieval hit rate</td></tr>
-                <tr><td>Content volume</td><td>10-20 pages per quarter</td><td>50-200+ pages per month for competitive coverage</td></tr>
-                <tr><td>Typical monthly cost</td><td>$1,500-$10,000</td><td>$500-$5,000 (or $79.99 automated)</td></tr>
+                <tr><td>Typical monthly cost</td><td>$1,500-$10,000</td><td>$500-$5,000</td></tr>
               </tbody>
             </table>
-          </div>
-
-          <div className="aipush-seo-callout">
-            <p>The cost-to-content ratio is the defining advantage of automated AI SEO. A traditional agency producing 20 pages per month costs $3,000-$8,000. AIPUSH generates 600 AI-optimized pages monthly per client for $79.99 — a 150x cost efficiency gain with built-in quality gates.</p>
           </div>
 
           <h2>What Are the Different AI SEO Service Models?</h2>
@@ -206,11 +182,11 @@ export function AiSeoServices() {
           </p>
           <h3>Agency Services</h3>
           <p>
-            An <Link to="/ai-seo-agency">AI SEO agency</Link> handles strategy, content creation, technical implementation, and monitoring as a managed service. Typical cost: $3,000-$10,000/month. Best for mid-market businesses that want hands-off management. Agencies provide broader capabilities but at higher cost, and content volume is limited by human production capacity — typically 20-40 pages per month.
+            An <Link to="/ai-seo-agency">AI SEO agency</Link> handles strategy, content creation, technical implementation, and monitoring as a managed service. Typical cost: $3,000-$10,000/month. Best for mid-market businesses that want hands-off management. Agencies provide broader capabilities but at higher cost, and content volume is limited by human production capacity.
           </p>
           <h3>Automated Platforms</h3>
           <p>
-            Platforms like AIPUSH automate the entire pipeline: they analyze your business, generate structured content, run quality audits, and publish directly to your domain. Typical cost: $79.99/month. Best for businesses that need high content volume (20+ pages/day) with consistent quality. The trade-off is less customization per page, offset by volume and consistency that manual approaches cannot match. Evaluating an <Link to="/ai-seo-company">AI SEO company</Link> against these criteria helps you decide which model fits.
+            Automated platforms run the entire pipeline: they analyze your business, generate structured content, run quality audits, and publish directly to your domain. Best for businesses that need high content volume with consistent quality. The trade-off is less customization per page. Evaluating an <Link to="/ai-seo-company">AI SEO company</Link> against these criteria helps you decide which model fits.
           </p>
 
           <h2>How Do You Evaluate an AI SEO Service Provider?</h2>
@@ -221,7 +197,7 @@ export function AiSeoServices() {
             <li>Ask for citation evidence — can they show their clients appearing in ChatGPT, Perplexity, or AI Overviews for relevant queries?</li>
             <li>Test their content — disable JavaScript in your browser and check if their published pages render fully. If content disappears, their "AI SEO" is useless.</li>
             <li>Check for Schema.org — view source on pages they have produced. Article, Organization, and BreadcrumbList JSON-LD should be present.</li>
-            <li>Assess content volume — fewer than 15 pages per month is unlikely to build the topical density required for consistent AI retrieval.</li>
+            <li>Assess content volume: ask for the exact number of pages published per month.</li>
             <li>Demand AI-specific reporting — traditional rank tracking is not enough. They should measure citation frequency, retrieval hit rates, or <Link to="/ai-visibility-tracking">AI visibility tracking</Link> metrics.</li>
           </ol>
 
@@ -231,7 +207,7 @@ export function AiSeoServices() {
 
           <h2>What Does an AI SEO Service Engagement Look Like?</h2>
           <p>
-            A typical AI SEO service engagement follows a five-phase process: discovery and audit, strategy development, content production, technical implementation, and ongoing optimization with visibility monitoring. The timeline from kickoff to first measurable AI citations is typically 4-8 weeks for automated platforms and 8-16 weeks for manual service providers.
+            A typical AI SEO service engagement follows a five-phase process: discovery and audit, strategy development, content production, technical implementation, and ongoing optimization with visibility monitoring.
           </p>
           <div className="aipush-seo-timeline">
             <div className="aipush-seo-timeline-step">
@@ -263,18 +239,10 @@ export function AiSeoServices() {
 
           <h2>How Much Do AI SEO Services Cost?</h2>
           <p>
-            AI SEO services range from $79.99/month for automated platforms to $10,000+/month for full-service agency engagements. The right investment depends on your content volume needs, internal capabilities, and how much customization each page requires. For most businesses, automated platforms offer the best cost-to-impact ratio because AI visibility is fundamentally a volume game.
+            AI SEO services range up to $10,000+/month for full-service agency engagements. The right investment depends on your content volume needs, internal capabilities, and how much customization each page requires.
           </p>
 
           <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Automated platform (e.g. AIPUSH)</span><span>$79.99/mo</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "5%"}} />
-              </div>
-            </div>
             <div className="aipush-seo-bar-row">
               <div className="aipush-seo-bar-label">
                 <span>Freelance AI SEO consultant</span><span>$2,000–$5,000/mo</span>
@@ -301,7 +269,7 @@ export function AiSeoServices() {
             </div>
           </div>
           <p>
-            The content volume comparison makes the cost difference stark. A $5,000/month consultant might produce 15-20 optimized pages. A $7,000/month agency delivers 30-40 pages. AIPUSH produces 600 pages monthly per client — at $79.99. The quality floor is enforced by automated audit gates that check every page for structural compliance, factual density, and uniqueness before publishing. Understanding <Link to="/ai-search-optimization">how AI search engines select sources</Link> makes it clear why volume at consistent quality is the winning formula.
+            Understanding <Link to="/ai-search-optimization">how AI search engines select sources</Link> helps you judge which model fits.
           </p>
 
           <h2>Frequently Asked Questions</h2>
@@ -313,24 +281,18 @@ export function AiSeoServices() {
             <p>No legitimate provider can guarantee specific citations. AI platforms update their retrieval methods frequently, and citation results vary by query. What services can guarantee is that your content meets the structural, technical, and quality standards required for retrieval eligibility. The rest is a function of volume, relevance, and competitive density in your niche.</p>
 
             <h3>How many pages do I need for AI SEO to work?</h3>
-            <p>Our data across clients shows a clear threshold: businesses with 15+ topically clustered pages see 4x the citation rate of those with fewer than 5. Beyond 50 pages, citation rates continue to climb but with diminishing marginal returns per page. The minimum viable footprint is 15-20 well-structured pages covering your core service queries.</p>
-
-            <h3>Is $79.99/month too cheap for real AI SEO?</h3>
-            <p>No — it reflects automation economics. Manual labor is expensive; compute is cheap. AIPUSH automates research, writing, auditing, and publishing through a fully automated pipeline. There is no human bottleneck, so the per-client cost is a fraction of manual services. The quality standard is enforced by automated audit gates, not human reviewers, which is both more consistent and more scalable.</p>
-
-            <h3>What results should I expect in the first 90 days?</h3>
-            <p>In the first 30 days, expect your content foundation to be built and published. By day 60, AI crawlers will have indexed your new pages and you should see initial retrieval signals. By day 90, businesses typically see their first consistent citations in AI-generated answers for queries within their target clusters. Full momentum builds over 6-12 months as content volume compounds.</p>
+            <p>The minimum viable footprint is 15-20 well-structured pages covering your core service queries.</p>
           </div>
 
           <h2>Are AI SEO Services Worth the Investment?</h2>
           <p>
-            AI SEO services are worth the investment for any business whose customers use AI assistants during their research or buying process — which, by 2026, is the majority of online consumers. The shift from click-based search to answer-based search is structural, not cyclical. Businesses that establish AI visibility now are building a compounding advantage that will be harder and more expensive to achieve later as competition for AI citations intensifies. Whether through a consultant, an agency, or an automated platform like AIPUSH, the important thing is to start producing AI-optimized content at volume with consistent quality.
+            AI SEO services are worth the investment for any business whose customers use AI assistants during their research or buying process. The shift from click-based search to answer-based search is structural, not cyclical. Businesses that establish AI visibility now are building a compounding advantage that will be harder and more expensive to achieve later as competition for AI citations intensifies. Whether through a consultant, an agency, or an automated platform, the important thing is to start producing AI-optimized content at volume with consistent quality.
           </p>
           <p>
-            Ready to automate your AI visibility? <Link to="/login">Start with AIPUSH</Link> and let our pipeline generate 20 Per day, all-inclusive on your domain — with built-in audit gates for quality, uniqueness, and structural compliance. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization</Link> and <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link> for deeper strategic context.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization</Link> and <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link> for deeper strategic context.
           </p>
 
-          <InlineSignup pageSlug="ai-seo-services" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="ai-seo-services" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-seo-vs-traditional-seo-guide">AI SEO vs Traditional SEO</Link>

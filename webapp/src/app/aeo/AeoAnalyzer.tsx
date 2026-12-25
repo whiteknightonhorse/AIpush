@@ -662,7 +662,7 @@ function Results({ data, scanId, unlocked, lockedCount, sent, gate, onScanAnothe
   const scrollToFindings = () => { const el = findingsRef.current; if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 16, behavior: "smooth" }); };
   const scrollToCat = (id: string) => { const el = document.getElementById("cat-" + id); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 16, behavior: "smooth" }); };
 
-  if (data.access === "blocked" || data.score === null || data.level === null) {
+  if (data.access !== "ok" || data.score === null || data.level === null) {
     return (
       <div style={{ minHeight: "100vh", padding: "74px 18px 80px" }}>
         <div style={{ width: "min(720px,100%)", margin: "0 auto", display: "grid", gap: 18 }}>

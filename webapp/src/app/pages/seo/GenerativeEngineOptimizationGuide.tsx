@@ -131,27 +131,8 @@ export function GenerativeEngineOptimizationGuide() {
             Generative engine optimization (GEO) is the practice of structuring your website content so that AI-powered search engines (ChatGPT, Perplexity, Google AI Overviews, Microsoft Copilot, and Gemini) can retrieve, understand, and cite your pages when generating answers to user queries. Where traditional SEO targets ranking positions on a results page, GEO targets source selection inside generated responses.
           </p>
           <p>
-            The term emerged in late 2024 as researchers at Georgia Tech and other institutions formalized the difference between optimizing for link-based search and optimizing for answer-based search. The shift matters because AI-generated answers are binary: your content is either selected as a cited source or completely invisible. There is no "page two." At AIPUSH, we generate GEO-optimized pages daily across businesses, and our data confirms that businesses practicing structured generative engine optimization see citation rates 3-5x higher than those relying on traditional SEO alone.
+            The term emerged in late 2024 as researchers at Georgia Tech and other institutions formalized the difference between optimizing for link-based search and optimizing for answer-based search. The shift matters because AI-generated answers are binary: your content is either selected as a cited source or completely invisible. There is no "page two."
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">GEO pages generated daily</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>3–5x</div>
-              <div className="aipush-seo-stat-label">Citation rate increase with GEO</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>20</div>
-              <div className="aipush-seo-stat-label">Active businesses optimized</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>40%</div>
-              <div className="aipush-seo-stat-label">Of queries now touch AI answers</div>
-            </div>
-          </div>
 
           <h2>How Does Generative Engine Optimization Differ from Traditional SEO?</h2>
           <p>
@@ -172,7 +153,6 @@ export function GenerativeEngineOptimizationGuide() {
                 <tr><td>Content format</td><td>Keyword-rich, long-form</td><td>Answer-first, schema-enriched, self-contained</td></tr>
                 <tr><td>Visibility model</td><td>Graduated (position 1 vs. 10)</td><td>Binary (cited or invisible)</td></tr>
                 <tr><td>Measurement</td><td>Rankings, organic traffic, CTR</td><td>Citation count, source selection rate</td></tr>
-                <tr><td>Content volume</td><td>10-50 pages typical</td><td>50-500+ pages for topical authority</td></tr>
               </tbody>
             </table>
           </div>
@@ -182,7 +162,7 @@ export function GenerativeEngineOptimizationGuide() {
             GEO-ready content follows three patterns: answer-first paragraph structure where the first 40-60 words of every section directly answer the heading question, explicit factual statements with specific numbers and attributes that AI models can extract with confidence, and semantic HTML elements (lists, tables, headings) that enable clean machine parsing.
           </p>
           <p>
-            AI retrieval systems evaluate candidate pages by scanning for passages that directly address the user's query. Pages that open with a clear answer are selected far more often than pages that build up through narrative prose. Our analysis of pages generated through AIPUSH shows that answer-first formatting with at least two HTML lists and one comparison table achieves 60% higher citation rates in AI Overviews compared to narrative-only pages on the same topics. The reason is mechanical: language models extract contiguous text blocks as candidate citations, and answer-first blocks are the most extractable.
+            AI retrieval systems evaluate candidate pages by scanning for passages that directly address the user's query. Open each page with a clear answer instead of building up to it through narrative prose. The reason is mechanical: language models extract contiguous text blocks as candidate citations, and answer-first blocks are the most extractable.
           </p>
           <ul>
             <li>Start every section with a direct 40-60 word answer to the heading question</li>
@@ -193,7 +173,7 @@ export function GenerativeEngineOptimizationGuide() {
           </ul>
 
           <div className="aipush-seo-callout">
-            <p>The single most impactful GEO pattern is answer-first formatting. Pages where every H2 section begins with a direct, extractable answer see 60% higher citation rates in AI-generated responses compared to narrative-structured pages on the same topics.</p>
+            <p>The single most impactful GEO pattern is answer-first formatting.</p>
           </div>
 
           <h2>Which AI Search Engines Does GEO Target?</h2>
@@ -216,7 +196,7 @@ export function GenerativeEngineOptimizationGuide() {
             GEO demands server-rendered HTML (not client-side JavaScript rendering), Schema.org structured data markup, sub-2-second server response times, crawlable robots.txt configuration, complete XML sitemaps, semantic heading hierarchy, and clean URL structures. These technical foundations determine whether AI crawlers can access and parse your content at all.
           </p>
           <p>
-            The most critical technical requirement is server-side rendering. AI crawlers typically do not execute JavaScript, so content loaded via client-side React, Angular, or Vue frameworks is invisible to retrieval systems. If your business pages render as blank HTML shells until JavaScript runs, you have zero GEO presence regardless of content quality. Beyond rendering, Schema.org JSON-LD markup provides machine-readable entity definitions: Article schema tells retrieval systems what a page covers, Organization and LocalBusiness schemas define your entity, and Product schemas describe offerings with structured attributes. Pages with complete structured data receive 40% more retrieval hits in our analysis. For more on technical implementation, see our guide on <Link to="/optimize-website-for-ai">optimizing your website for AI</Link>.
+            The most critical technical requirement is server-side rendering. AI crawlers typically do not execute JavaScript, so content loaded via client-side React, Angular, or Vue frameworks is invisible to retrieval systems. If your business pages render as blank HTML shells until JavaScript runs, you have zero GEO presence regardless of content quality. Beyond rendering, Schema.org JSON-LD markup provides machine-readable entity definitions: Article schema tells retrieval systems what a page covers, Organization and LocalBusiness schemas define your entity, and Product schemas describe offerings with structured attributes. For more on technical implementation, see our guide on <Link to="/optimize-website-for-ai">optimizing your website for AI</Link>.
           </p>
 
           <h3>Essential Technical Checklist</h3>
@@ -258,64 +238,14 @@ export function GenerativeEngineOptimizationGuide() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Scale with Consistent Publishing</h3>
-              <p className="aipush-seo-timeline-text">Publish 5-20 new answer pages weekly to expand your retrieval footprint. Platforms like AIPUSH automate this entirely — generating 20 GEO-optimized pages daily per business with built-in quality audits and uniqueness verification.</p>
+              <p className="aipush-seo-timeline-text">Publish 5-20 new answer pages weekly to expand your retrieval footprint.</p>
             </div>
           </div>
 
           <h2>What Results Can You Expect from GEO?</h2>
           <p>
-            Businesses implementing structured generative engine optimization typically see initial AI citations within 4-8 weeks, with compounding results as content volume grows. Businesses publishing 15+ topically clustered pages achieve citation rates 4x higher than those with fewer than 5 pages, and the gap widens over time as topical authority accumulates.
+            The results are non-linear. A single optimized page may or may not be cited, so a consistent publishing cadence matters more than the perfection of any one page.
           </p>
-          <p>
-            The results are non-linear. A single optimized page may or may not be cited. But 20 pages on related subtopics create a topical cluster that AI retrieval systems recognize as authoritative, dramatically increasing the probability that any individual page is selected. This compounding dynamic is why consistent publishing cadence matters more than individual page perfection. For a local electrician, 20 pages covering emergency repair, panel upgrades, EV charger installation, whole-house rewiring, lighting design, surge protection, and other services creates a topical footprint that dominates AI recommendations for electrical services in their area.
-          </p>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Answer-first structured pages</span><span>92%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "92%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Schema.org markup present</span><span>78%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "78%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Server-rendered HTML</span><span>85%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "85%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Topical cluster (10+ pages)</span><span>71%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "71%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Client-side JS only (no SSR)</span><span>12%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "12%"}} />
-              </div>
-            </div>
-          </div>
-
-          <div className="aipush-seo-callout">
-            <p>GEO results compound with volume. A single page has uncertain citation potential, but a cluster of 15+ topically related pages creates authoritative density that AI retrieval systems strongly favor — producing 4x higher citation rates than sparse content sites.</p>
-          </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
@@ -325,11 +255,8 @@ export function GenerativeEngineOptimizationGuide() {
             <h3>Does GEO replace traditional SEO?</h3>
             <p>No. GEO extends traditional SEO into the AI answer layer. The structural improvements required for GEO (clean HTML, explicit facts, semantic markup, and organized content clusters) also improve traditional search rankings. Businesses should pursue both simultaneously. The good news is that most GEO best practices also improve Google rankings, making this a strategy with compounding returns across both channels.</p>
 
-            <h3>How many pages do I need for effective GEO?</h3>
-            <p>Our data shows a clear threshold effect: businesses with fewer than 5 structured pages see sporadic citations, those with 10-15 pages see consistent citations within their topic area, and those with 20+ pages establish dominant topical authority. AIPUSH generates 20 pages daily per business, reaching the authority threshold within the first week of operation.</p>
-
             <h3>Can a small business compete with large brands through GEO?</h3>
-            <p>Yes. AI answer engines do not inherently favor brand size — they favor content specificity. A local accountant with 25 structured pages covering tax preparation, bookkeeping, payroll, and business formation for their metro area will outperform a national accounting chain with a single generic services page in location-specific AI recommendations. Content quality and structure determine citation, not brand budget.</p>
+            <p>Yes. AI answer engines do not inherently favor brand size — they favor content specificity. Content quality and structure determine citation, not brand budget.</p>
 
             <h3>How do I measure GEO success?</h3>
             <p>Track three metrics: citation count (how often AI assistants mention your business), source selection rate (percentage of relevant queries where your content is cited), and referral traffic from AI platforms. You can test manually by asking ChatGPT, Perplexity, and Copilot questions your customers would ask, or use tools like <Link to="/ai-visibility-tracking">AI visibility tracking</Link> to automate monitoring.</p>
@@ -337,13 +264,13 @@ export function GenerativeEngineOptimizationGuide() {
 
           <h2>Is Generative Engine Optimization Worth the Investment?</h2>
           <p>
-            Generative engine optimization is not optional for businesses that depend on online discovery. The share of user queries flowing through AI-generated answers grows every quarter, and businesses without GEO-optimized content are progressively invisible to this entire channel. The structural investments required (answer-first content, schema markup, server rendering, and content clustering) simultaneously improve traditional search performance, making GEO a strategy with zero downside and compounding upside.
+            Generative engine optimization is not optional for businesses that depend on online discovery. Businesses without GEO-optimized content are invisible to this entire channel. The structural investments required (answer-first content, schema markup, server rendering, and content clustering) simultaneously improve traditional search performance, making GEO a strategy with zero downside and compounding upside.
           </p>
           <p>
-            Ready to automate your generative engine optimization? <Link to="/login">Start with AIPUSH</Link> and let our pipeline generate 20 GEO-optimized pages daily on your domain. Explore our related guides on <Link to="/how-to-rank-in-chatgpt">how to rank in ChatGPT</Link>, <Link to="/add-my-business-to-chatgpt">how to add your business to ChatGPT</Link>, <Link to="/llm-seo">LLM SEO</Link>, and <Link to="/how-to-appear-in-ai-answers">how to appear in AI-generated answers</Link>.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our related guides on <Link to="/how-to-rank-in-chatgpt">how to rank in ChatGPT</Link>, <Link to="/how-to-get-mentioned-in-chatgpt">how to add your business to ChatGPT</Link>, <Link to="/llm-seo">LLM SEO</Link>, and <Link to="/how-to-appear-in-ai-answers">how to appear in AI-generated answers</Link>.
           </p>
 
-          <InlineSignup pageSlug="generative-engine-optimization" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="generative-engine-optimization" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-search-optimization">AI Search Optimization</Link>

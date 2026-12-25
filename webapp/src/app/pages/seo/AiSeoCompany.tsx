@@ -7,7 +7,7 @@ export function AiSeoCompany() {
     window.scrollTo(0, 0);
     const slug = "ai-seo-company";
     const pageTitle = "AI SEO Company — What They Do & How to Choose | AIPUSH";
-    const description = "What does an AI SEO company actually do? Compare service models, learn evaluation criteria, and discover when automation outperforms agency retainers for AI visibility.";
+    const description = "What does an AI SEO company actually do? Compare service models, learn evaluation criteria, and decide when to automate instead of paying an agency retainer.";
     const url = `https://aipush.app/${slug}`;
     const image = `https://aipush.app/og/${slug}.jpg`;
     const dateISO = "2026-03-18T00:00:00+00:00";
@@ -73,7 +73,7 @@ export function AiSeoCompany() {
 
   const slug = "ai-seo-company";
   const title = "AI SEO Company";
-  const description = "What does an AI SEO company actually do? Compare service models, learn evaluation criteria, and discover when automation outperforms agency retainers for AI visibility.";
+  const description = "What does an AI SEO company actually do? Compare service models, learn evaluation criteria, and decide when to automate instead of paying an agency retainer.";
   const dateStr = "2026-03-18T00:00:00+00:00";
   const dateDisplay = "March 18, 2026";
 
@@ -114,7 +114,7 @@ export function AiSeoCompany() {
         <section className="aipush-seo-hero">
           <h1 className="aipush-seo-heroTitle">AI SEO Company: What They Do, What to Expect, and When to Automate Instead</h1>
           <p className="aipush-seo-heroSub">
-            The market for AI-optimized search visibility is growing fast. Here is how to evaluate whether you need an AI SEO company, what services actually matter, and where automation delivers more than a retainer.
+            Here is how to evaluate whether you need an AI SEO company, what services actually matter, and when to automate instead.
           </p>
           <p className="aipush-seo-updated">
             Last updated: <time dateTime="2026-03-18">{dateDisplay}</time>
@@ -134,21 +134,6 @@ export function AiSeoCompany() {
           <p>
             This is a fundamentally different discipline. Google ranks pages by backlinks, domain authority, and keyword relevance. AI answer engines rank sources by semantic clarity, factual density, and structural consistency. A page that ranks #1 on Google may never appear in a ChatGPT answer if its content is buried inside marketing language, JavaScript-rendered SPAs, or thin wrapper pages. An AI SEO company bridges that gap by restructuring how your content is authored, published, and maintained.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>68%</div>
-              <div className="aipush-seo-stat-label">of B2B buyers now use AI assistants for vendor research</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">AI-optimized pages generated daily by AIPUSH</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>3x</div>
-              <div className="aipush-seo-stat-label">higher citation rate for structured semantic content</div>
-            </div>
-          </div>
 
           {/* Section 2 */}
           <h2>How Is AI SEO Different from Traditional SEO?</h2>
@@ -186,9 +171,9 @@ export function AiSeoCompany() {
           </p>
 
           <ul>
-            <li><strong>AI Visibility Audit</strong> &mdash; Probe ChatGPT, Perplexity, and Gemini with your target queries to measure current citation rate. Our system at AIPUSH runs a <Link to="/ai-search-optimization">5-prompt AI visibility check</Link> against live models to score your domain&rsquo;s presence.</li>
+            <li><strong>AI Visibility Audit</strong> &mdash; Probe ChatGPT, Perplexity, and Gemini with your target queries to measure current citation rate.</li>
             <li><strong>Semantic Content Architecture</strong> &mdash; Map the full intent graph for your business vertical and create structured answer units that address each sub-query independently.</li>
-            <li><strong>Automated Page Publishing</strong> &mdash; Generate and publish audit-verified HTML pages on your domain daily. At AIPUSH, our pipeline produces 20 pages per day per client across active businesses.</li>
+            <li><strong>Automated Page Publishing</strong> &mdash; Generate and publish audit-verified HTML pages on your domain daily.</li>
             <li><strong>Citation Monitoring</strong> &mdash; Track whether AI models cite your domain over time, detect drops, and trigger content refreshes when coverage declines.</li>
           </ul>
 
@@ -208,7 +193,7 @@ export function AiSeoCompany() {
             <li><strong>Ask where content is published.</strong> It must be on your domain (a subdomain you control), not on the agency&rsquo;s blog or a shared content network.</li>
             <li><strong>Verify content quality.</strong> Ask for sample published pages. Check that they use semantic HTML (not rendered via JavaScript), contain structured H2/H3 headings with direct answers, and pass a basic <Link to="/how-to-appear-in-ai-answers">AI discoverability checklist</Link>.</li>
             <li><strong>Check publishing cadence.</strong> AI models refresh their training data and retrieval indexes continuously. A one-time content dump does not maintain authority. Look for daily or weekly publishing commitments.</li>
-            <li><strong>Understand pricing models.</strong> Retainer-based consulting ($3,000-$10,000/month) is the traditional model. Automated platforms like AIPUSH deliver the same output for $79.99/month because the pipeline is software, not billable hours.</li>
+            <li><strong>Understand pricing models.</strong> Retainer-based consulting ($3,000-$10,000/month) is the traditional model.</li>
           </ol>
 
           {/* Section 5 */}
@@ -217,43 +202,8 @@ export function AiSeoCompany() {
             Hire an AI SEO company when you need custom strategy development, competitive intelligence across complex verticals, or hands-on content that requires deep domain expertise. Use automation when you need consistent daily publishing volume, predictable costs, and a system that scales without adding headcount.
           </p>
           <p>
-            For most small and mid-size businesses, the bottleneck is not strategy &mdash; it is execution. You already know what your business does and who your customers are. What you lack is a system that converts that knowledge into AI-readable, structured, audited pages published on your domain every day. That is exactly what <Link to="/llm-seo">LLM SEO automation</Link> platforms solve.
+            If you already know what your business does and who your customers are, your bottleneck is execution, not strategy. What you lack is a system that converts that knowledge into AI-readable, structured, audited pages published on your domain every day. That is exactly what <Link to="/llm-seo">LLM SEO automation</Link> platforms solve.
           </p>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Publishing consistency (automation)</span><span>98%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "98%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Publishing consistency (agency)</span><span>41%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "41%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Audit-verified content quality</span><span>100%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "100%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Cost per page (automation vs. agency)</span><span>94% lower</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "94%"}} />
-              </div>
-            </div>
-          </div>
 
           {/* Section 6 */}
           <h2>What Does the AI SEO Company Workflow Look Like?</h2>
@@ -265,7 +215,7 @@ export function AiSeoCompany() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">1</div>
               <h3 className="aipush-seo-timeline-title">Business Intelligence Profiling</h3>
-              <p className="aipush-seo-timeline-text">Analyze your website, extract service offerings, identify target audience, and build a structured data profile that AI models can parse. At AIPUSH, our <Link to="/optimize-website-for-ai">Material Intelligence Pipeline</Link> automates this entirely.</p>
+              <p className="aipush-seo-timeline-text">Analyze your website, extract service offerings, identify target audience, and build a structured data profile that AI models can parse.</p>
             </div>
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">2</div>
@@ -297,28 +247,23 @@ export function AiSeoCompany() {
           {/* Section 7 */}
           <h2>How Much Does an AI SEO Company Cost?</h2>
           <p>
-            AI SEO company pricing varies dramatically depending on the delivery model. Boutique consulting firms charge $3,000 to $15,000 per month for strategy, content creation, and ongoing optimization. Mid-tier agencies offering AI-specific packages typically price between $1,500 and $5,000 per month. Automated platforms like AIPUSH deliver daily publishing at $79.99 per month &mdash; a 99% cost reduction compared to agency retainers.
+            AI SEO company pricing varies dramatically depending on the delivery model. Boutique consulting firms charge $3,000 to $15,000 per month for strategy, content creation, and ongoing optimization. Mid-tier agencies offering AI-specific packages typically price between $1,500 and $5,000 per month.
           </p>
           <p>
-            The cost difference is structural, not a quality compromise. Agencies bill for human hours: writers, strategists, account managers, meeting time. Automated systems replace those hours with software pipelines that generate, audit, and publish content without human intervention. Our system processes AI-optimized pages daily across clients on a single infrastructure &mdash; the marginal cost per additional client is near zero.
+            Agencies bill for human hours: writers, strategists, account managers, meeting time. Automated systems replace those hours with software pipelines that generate, audit, and publish content without human intervention.
           </p>
 
           <div className="aipush-seo-table-wrap">
             <table className="aipush-seo-table">
               <thead>
-                <tr><th>Model</th><th>Monthly Cost</th><th>Pages/Month</th><th>Cost per Page</th></tr>
+                <tr><th>Model</th><th>Monthly Cost</th></tr>
               </thead>
               <tbody>
-                <tr><td>Boutique AI SEO agency</td><td>$5,000 &ndash; $15,000</td><td>10 &ndash; 30</td><td>$170 &ndash; $500</td></tr>
-                <tr><td>Mid-tier agency</td><td>$1,500 &ndash; $5,000</td><td>8 &ndash; 20</td><td>$75 &ndash; $250</td></tr>
-                <tr><td>Freelance AI SEO consultant</td><td>$500 &ndash; $2,000</td><td>4 &ndash; 10</td><td>$50 &ndash; $200</td></tr>
-                <tr><td>AIPUSH (automated)</td><td>$79.99</td><td>600</td><td>$0.03</td></tr>
+                <tr><td>Boutique AI SEO agency</td><td>$5,000 &ndash; $15,000</td></tr>
+                <tr><td>Mid-tier agency</td><td>$1,500 &ndash; $5,000</td></tr>
+                <tr><td>Freelance AI SEO consultant</td><td>$500 &ndash; $2,000</td></tr>
               </tbody>
             </table>
-          </div>
-
-          <div className="aipush-seo-callout">
-            <p>At $79.99/month for 20 pages per day, AIPUSH produces more AI-optimized content in one week than most agencies deliver in an entire quarter. Every page is audit-verified before publishing &mdash; the same quality gate a human editor would enforce, applied automatically at scale.</p>
           </div>
 
           {/* FAQ Section */}
@@ -329,11 +274,6 @@ export function AiSeoCompany() {
               Traditional SEO agencies optimize for Google link rankings, not AI source selection. If your customers are using ChatGPT, Perplexity, or Gemini to research vendors, you need AI-specific optimization. Some forward-thinking agencies now offer AI SEO services, but verify they have actual <Link to="/how-to-rank-in-chatgpt">AI visibility measurement capabilities</Link>, not just rebranded blog writing.
             </p>
 
-            <h3>How long does it take for AI SEO to show results?</h3>
-            <p>
-              AI models update their retrieval indexes faster than Google updates its search index. With daily publishing, most businesses see initial AI citations within 2-4 weeks. Full semantic coverage across a commercial query set typically takes 60-90 days of consistent publishing. This is significantly faster than the 6-12 month timeline for traditional SEO.
-            </p>
-
             <h3>Can an AI SEO company guarantee that ChatGPT will recommend my business?</h3>
             <p>
               No &mdash; and you should avoid any vendor making that claim. AI models select sources based on content quality, relevance, and authority signals, but the selection process is probabilistic, not deterministic. What an honest AI SEO company can guarantee is that your content will be structured for maximum discoverability and published consistently on your domain.
@@ -341,25 +281,25 @@ export function AiSeoCompany() {
 
             <h3>What is the difference between an AI SEO company and an AI SEO consultant?</h3>
             <p>
-              An <Link to="/ai-seo-consultant">AI SEO consultant</Link> typically provides strategy and recommendations that your team implements. An AI SEO company handles end-to-end execution: auditing, content generation, publishing, and monitoring. An <Link to="/ai-seo-agency">AI SEO agency</Link> is the retainer-based variant &mdash; a dedicated team managing your AI visibility on an ongoing basis. If you lack internal resources for execution, a full-service company, agency, or an automated platform like AIPUSH is the better fit.
+              An <Link to="/ai-seo-consultant">AI SEO consultant</Link> typically provides strategy and recommendations that your team implements. An AI SEO company handles end-to-end execution: auditing, content generation, publishing, and monitoring. An <Link to="/ai-seo-agency">AI SEO agency</Link> is the retainer-based variant &mdash; a dedicated team managing your AI visibility on an ongoing basis. If you lack internal resources for execution, a full-service company, agency, or an automated platform is the better fit.
             </p>
 
             <h3>Is automated AI SEO as effective as a human-run AI SEO company?</h3>
             <p>
-              For the core task of generating structured, audit-verified, AI-readable pages at volume, automation consistently outperforms human teams on speed, consistency, and cost. Where human expertise adds value is in high-level competitive strategy, brand voice development, and cross-channel integration. Most businesses benefit from automating the execution layer and reserving human effort for strategic decisions.
+              They do different work. Automation generates, audits, and publishes structured, AI-readable pages at volume. Human expertise adds value in high-level competitive strategy, brand voice development, and cross-channel integration.
             </p>
           </div>
 
           {/* Conclusion */}
           <h2>Is Hiring an AI SEO Company the Right Move for Your Business?</h2>
           <p>
-            An AI SEO company can accelerate your visibility in AI-powered search &mdash; but only if their methodology matches the actual mechanics of how AI models select sources. Evaluate vendors on their ability to audit AI visibility, publish structured content on your domain, and measure citation performance over time. For most businesses, the highest-ROI path is automated publishing that runs daily without human bottlenecks.
+            An AI SEO company can accelerate your visibility in AI-powered search &mdash; but only if their methodology matches the actual mechanics of how AI models select sources. Evaluate vendors on their ability to audit AI visibility, publish structured content on your domain, and measure citation performance over time.
           </p>
           <p>
-            Ready to automate your AI visibility? <Link to="/login">Start with AIPUSH</Link> and let our system generate 20 optimized pages per day on your domain &mdash; fully automated, audit-verified, and built for how AI search works.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card.
           </p>
 
-          <InlineSignup pageSlug="ai-seo-company" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="ai-seo-company" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-seo-services">AI SEO Services</Link>

@@ -114,6 +114,11 @@ export function Methodology() {
           {"Our scanner could not read <host> on <date>: our request received HTTP <status> (<marker>). This is not a score. Verified AI crawlers come from their operators' addresses and may be treated differently. If this is your site, check your firewall or CDN bot settings and your server logs, then scan again."} This text replaces the result when our request for the home page, sent with a browser user-agent, ends in HTTP 401, 403, 429, 451 or 503 or in a challenge page, also after one retry 10 seconds later. The scan then has access "blocked": score, level, ladder and category scores are null, every check is "not measured", and no fixes are made.
         </p>
 
+        <h3>When our scanner gets no response</h3>
+        <p>
+          {"Our scanner got no response from <host> on <date> (<error class>). This is not a score. The site may have been down or slow, or closed to the address our scanner uses; a browser or an AI crawler may get a different answer. If this is your site, check that it is up, check your firewall or CDN settings and your server logs, then scan again."} This text replaces the result when our request for the home page, sent with a browser user-agent or with our scanner's own user-agent, ends without any HTTP status (timeout, connection refused, connection reset, TLS error), also after one retry (10 seconds later for the browser user-agent; on its own, after the scan's parallel requests, for our scanner's user-agent). The scan then has access "unreachable": score, level, ladder and category scores are null, every check is "not measured", and no fixes are made.
+        </p>
+
         <h2 id="llms-txt-check">What the llms.txt check means</h2>
         <p>
           This check passes when the file exists and parses. It does not show that AI crawlers fetch it or that it changes citations. Weight: {llmsWeight} of {totalWeight}.

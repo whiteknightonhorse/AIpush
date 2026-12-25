@@ -129,7 +129,7 @@ export function CompetitiveIntelligenceReport() {
           {/* ── H2 #1 ── */}
           <h2>What Is a Competitive Intelligence Report?</h2>
           <p>
-            A competitive intelligence report is a structured analysis of your competitors' strategies, market positioning, content coverage, and visibility across both traditional search and AI answer engines. It synthesizes raw competitor data into strategic insight — telling you not just what competitors are doing, but where the market gaps and opportunities are. Modern competitive intelligence increasingly measures <Link to="/ai-visibility-tracking">AI visibility</Link> alongside traditional metrics, because being cited by ChatGPT and Perplexity is now as valuable as ranking on Google.
+            A competitive intelligence report is a structured analysis of your competitors' strategies, market positioning, content coverage, and visibility across both traditional search and AI answer engines. It synthesizes raw competitor data into strategic insight — telling you not just what competitors are doing, but where the market gaps and opportunities are. Modern competitive intelligence also measures <Link to="/ai-visibility-tracking">AI visibility</Link> alongside traditional metrics.
           </p>
           <p>
             Unlike a one-time competitor snapshot, competitive intelligence is meant to be strategic and repeatable: it establishes a baseline, tracks changes over time, and surfaces emerging threats before they become market-share losses. The best analysis combines quantitative scoring with qualitative interpretation a decision-maker can act on.
@@ -140,10 +140,6 @@ export function CompetitiveIntelligenceReport() {
             <div>
               <div className="aipush-seo-stat-number" style={{ color: "var(--color-indigo)" }}>5</div>
               <div className="aipush-seo-stat-label">Readiness categories</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{ color: "var(--color-green)" }}>360°</div>
-              <div className="aipush-seo-stat-label">Market coverage</div>
             </div>
             <div>
               <div className="aipush-seo-stat-number" style={{ color: "var(--color-gold)" }}>&lt;1 min</div>
@@ -239,7 +235,7 @@ export function CompetitiveIntelligenceReport() {
           {/* ── H2 #5 ── */}
           <h2>How Much Does Competitive Intelligence Cost?</h2>
           <p>
-            Competitive intelligence from a consulting firm costs $5,000-$25,000 per engagement. AI-powered analysis delivers comparable strategic output for a fraction of that — and the first step is free. The <Link to="/">AIPUSH AEO analyzer</Link> scores how ready your site is for AI agents and answer engines, surfaces gaps, and hands you copy-ready fixes, with no account and no card. That readiness baseline is what every competitive intelligence effort should start from.
+            Competitive intelligence from a consulting firm costs $5,000-$25,000 per engagement. The first step is free. The <Link to="/">AIPUSH AEO analyzer</Link> scores how ready your site is for AI agents and answer engines, surfaces gaps, and hands you copy-ready fixes, with no account and no card. That readiness baseline is what every competitive intelligence effort should start from.
           </p>
 
           {/* ── H2 #6 ── */}
@@ -249,7 +245,7 @@ export function CompetitiveIntelligenceReport() {
             <p>Quarterly at minimum for most industries, monthly for fast-moving markets like SaaS and e-commerce. Because a free readiness scan takes under a minute, frequent refreshes are viable for businesses of any size.</p>
 
             <h3>Can competitive intelligence measure AI visibility?</h3>
-            <p>Yes — modern analysis measures which competitors are cited by ChatGPT, Perplexity, and Google AI Overviews. This is increasingly the most strategic section, since AI citations now drive a growing share of discovery.</p>
+            <p>Yes — modern analysis measures which competitors are cited by ChatGPT, Perplexity, and Google AI Overviews.</p>
 
             <h3>Who uses competitive intelligence?</h3>
             <p>Founders, marketing leads, and strategy teams use it to prioritize content investment, identify market gaps, and track competitive threats. A free analyzer makes the starting point accessible to businesses without a dedicated analyst.</p>

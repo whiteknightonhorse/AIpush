@@ -130,27 +130,8 @@ export function HowToRankInChatgpt() {
             Ranking in ChatGPT means your business, product, or content is selected as a source when the model generates answers to user queries. Unlike Google where ranking means appearing on a results page, ChatGPT ranking means being woven directly into the conversational response that users read and trust.
           </p>
           <p>
-            When a user asks ChatGPT for a recommendation, the model draws on patterns from training data and, increasingly, retrieval-augmented sources fetched in real time. A business that ranks in ChatGPT appears in these synthesized responses across multiple query variations. Our data at AIPUSH, drawn from generating AI-optimized pages daily across client sites, shows that businesses with structured, answer-oriented content appear in AI responses at rates three to five times higher than those relying on traditional marketing copy alone.
+            When a user asks ChatGPT for a recommendation, the model draws on patterns from training data and, increasingly, retrieval-augmented sources fetched in real time. A business that ranks in ChatGPT appears in these synthesized responses across multiple query variations.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>20</div>
-              <div className="aipush-seo-stat-label">Pages per day on your domain</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>3–5x</div>
-              <div className="aipush-seo-stat-label">Higher AI citation rate</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>100%</div>
-              <div className="aipush-seo-stat-label">Automated pipeline</div>
-            </div>
-          </div>
 
           <h2>How Does ChatGPT Choose Which Sources to Cite?</h2>
           <p>
@@ -162,7 +143,7 @@ export function HowToRankInChatgpt() {
 
           <h2>What Content Structure Gets Picked by ChatGPT?</h2>
           <p>
-            Content that gets picked by ChatGPT follows a question-and-answer format with explicit factual statements, clear heading hierarchy, and self-contained sections that each answer a specific query independently. Pages structured as atomic answer blocks consistently outperform long-form narrative content in AI citation frequency.
+            Content that gets picked by ChatGPT follows a question-and-answer format with explicit factual statements, clear heading hierarchy, and self-contained sections that each answer a specific query independently. Structure each page as atomic answer blocks rather than as one long-form narrative.
           </p>
           <p>
             The structural requirements break down into specific patterns. Each page should target one primary topic with supporting subtopics addressed under distinct H2 headings. Every section must open with a direct answer before expanding into details. Lists and tables provide scannable data that models extract efficiently. Avoid burying key facts inside paragraphs of introductory text. Place the answer first, then provide context and evidence.
@@ -196,19 +177,19 @@ export function HowToRankInChatgpt() {
             Topical authority is the single most important long-term factor for ranking in ChatGPT. Models develop stronger associations with businesses that demonstrate deep, consistent expertise across multiple related pages rather than those that publish isolated content on disconnected topics.
           </p>
           <p>
-            A local HVAC company with fifteen pages covering different heating and cooling scenarios in their service area will outperform a competitor with a single services page every time. Each page adds to the retrieval surface area, and each reinforces the brand-topic association the model uses when composing responses. This is not about publishing redundant content. Each page must cover a distinct angle: seasonal maintenance tips, emergency repair guidance, energy efficiency comparisons, specific equipment reviews. Together they form a content cluster that models recognize as authoritative. Building this cluster takes discipline but compounds in value because competitors who start later must publish significantly more content to match an established presence.
+            Each page adds to the retrieval surface area, and each reinforces the brand-topic association the model uses when composing responses. This is not about publishing redundant content. Each page must cover a distinct angle: seasonal maintenance tips, emergency repair guidance, energy efficiency comparisons, specific equipment reviews. Together they form a content cluster that models recognize as authoritative. Building this cluster takes discipline but compounds in value because competitors who start later must publish significantly more content to match an established presence.
           </p>
 
           <div className="aipush-seo-callout">
-            <p>Topical authority compounds over time. Each structured page you publish strengthens the association between your brand and your domain of expertise in AI models. Businesses with 15+ topic-specific pages see citation rates 4x higher than those with fewer than 5.</p>
+            <p>Topical authority compounds over time. Each structured page you publish strengthens the association between your brand and your domain of expertise in AI models.</p>
           </div>
 
           <h2>What Role Does Structured Data Play in AI Rankings?</h2>
           <p>
-            Structured data provides machine-readable context that helps AI retrieval systems classify, filter, and prioritize your content. Pages with Schema.org markup are indexed more accurately and matched to relevant queries more often than pages relying on unstructured text alone.
+            Structured data provides machine-readable context that helps AI retrieval systems classify, filter, and prioritize your content. Add Schema.org markup instead of relying on unstructured text alone.
           </p>
           <p>
-            The most impactful schema types for <Link to="/ai-search-optimization">AI search optimization</Link> include Organization, LocalBusiness, Product, FAQ, and Article schemas. These give retrieval systems explicit signals about what your page contains, who published it, and what entity it describes. For example, a LocalBusiness schema that specifies your service area, business hours, and service categories helps the model match your business to location-specific and service-specific queries. Our analysis of pages generated through the AIPUSH platform shows that pages with complete structured data receive 40% more retrieval hits than equivalent pages without markup.
+            The most impactful schema types for <Link to="/ai-search-optimization">AI search optimization</Link> include Organization, LocalBusiness, Product, FAQ, and Article schemas. These give retrieval systems explicit signals about what your page contains, who published it, and what entity it describes. For example, a LocalBusiness schema that specifies your service area, business hours, and service categories helps the model match your business to location-specific and service-specific queries.
           </p>
           <ol>
             <li>Add Organization or LocalBusiness schema to your homepage</li>
@@ -251,14 +232,14 @@ export function HowToRankInChatgpt() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">6</div>
               <h3 className="aipush-seo-timeline-title">Publish consistently</h3>
-              <p className="aipush-seo-timeline-text">Maintain a regular publishing cadence of 5-20 pages per week. Each page must target a distinct query and contain genuine depth. Automated platforms like AIPUSH can sustain this cadence at scale with 20 pages generated daily per client.</p>
+              <p className="aipush-seo-timeline-text">Maintain a regular publishing cadence of 5-20 pages per week. Each page must target a distinct query and contain genuine depth.</p>
             </div>
           </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>How long does it take to start ranking in ChatGPT?</h3>
-            <p>Most businesses begin appearing in ChatGPT responses within 4-8 weeks of publishing structured, answer-oriented content consistently. Retrieval-augmented systems can surface new content within days, while training data inclusion takes longer. The compounding effect of topical authority means citation frequency increases over time as more pages reinforce your brand-topic association.</p>
+            <p>Retrieval-augmented systems can surface new content within days, while training data inclusion takes longer. Keep publishing pages on the same topic so that each one reinforces your brand-topic association.</p>
 
             <h3>Does traditional SEO still matter if I focus on ChatGPT ranking?</h3>
             <p>Yes. Traditional SEO and ChatGPT ranking are complementary, not competing strategies. Many of the structural improvements that help you rank in ChatGPT, such as clear headings, explicit facts, and semantic markup, also improve Google rankings. The primary difference is that ChatGPT ranking requires more emphasis on answer-first formatting and topical clustering.</p>
@@ -270,18 +251,18 @@ export function HowToRankInChatgpt() {
             <p>Backlinks have minimal direct impact on ChatGPT source selection. While pages with strong backlink profiles may appear more frequently in retrieval indexes, the model evaluates content based on factual quality and topical relevance rather than link popularity. Focus on content structure over link building for AI visibility.</p>
 
             <h3>How many pages do I need to rank in ChatGPT?</h3>
-            <p>There is no fixed minimum, but our data shows that businesses with 15 or more topic-specific pages see significantly higher citation rates. Each page should cover a distinct query or scenario. Quality matters more than quantity, but sustained publishing builds the topical density that models associate with authority.</p>
+            <p>There is no fixed minimum. Each page should cover a distinct query or scenario. Quality matters more than quantity, but sustained publishing builds the topical density that models associate with authority.</p>
           </div>
 
           <h2>Is Ranking in ChatGPT Worth the Investment?</h2>
           <p>
-            Ranking in ChatGPT is one of the highest-return investments a business can make in 2026. As AI assistants become the default interface for product research, service recommendations, and decision-making queries, businesses absent from these responses lose a growing share of their addressable market. The structural improvements required to rank in ChatGPT, including clear content, structured data, and consistent publishing, also strengthen traditional search performance, making this a dual-benefit strategy.
+            Users ask AI assistants for product research, service recommendations, and decision-making queries, and businesses absent from these responses are not seen by those users. The structural improvements required to rank in ChatGPT, including clear content, structured data, and consistent publishing, also strengthen traditional search performance, making this a dual-benefit strategy.
           </p>
           <p>
-            Ready to automate your AI visibility? <Link to="/login">Start with AIPUSH</Link> and let our system generate optimized pages for your business automatically. Explore how <Link to="/chatgpt-indexing">ChatGPT discovers and indexes content</Link> to understand the full picture of AI-driven discoverability.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore how <Link to="/chatgpt-indexing">ChatGPT discovers and indexes content</Link> to understand the full picture of AI-driven discoverability.
           </p>
 
-          <InlineSignup pageSlug="how-to-rank-in-chatgpt" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="how-to-rank-in-chatgpt" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/how-to-get-mentioned-in-chatgpt">How to Get Mentioned in ChatGPT</Link>

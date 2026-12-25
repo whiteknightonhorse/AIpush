@@ -130,78 +130,16 @@ export function AiSeoConsultant() {
             An AI SEO consultant is a specialist who helps businesses optimize their online presence for AI-powered search engines and language models, not just traditional Google rankings. Their work focuses on ensuring your content is discoverable, retrievable, and citable by systems like ChatGPT, Perplexity, Google AI Overviews, and Microsoft Copilot.
           </p>
           <p>
-            Traditional SEO consultants optimize for backlinks, keyword density, and page-one rankings. An AI SEO consultant operates in a fundamentally different domain: source selection. AI search systems do not rank pages on a results list. They select sources to inform generated answers. The consultant's job is to make your business one of those selected sources. At AIPUSH, where we generate AI-optimized pages across client sites, we have mapped the exact content signals that drive AI source selection — and these signals form the core toolkit of any competent AI SEO consultant. The discipline is new, but the impact is already measurable: businesses that invest in AI SEO consulting see citation rates 3-5x higher than those relying on traditional optimization alone.
+            Traditional SEO consultants optimize for backlinks, keyword density, and page-one rankings. An AI SEO consultant operates in a fundamentally different domain: source selection. AI search systems do not rank pages on a results list. They select sources to inform generated answers. The consultant's job is to make your business one of those selected sources. The content signals that drive AI source selection form the core toolkit of any competent AI SEO consultant.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>3–5x</div>
-              <div className="aipush-seo-stat-label">Higher AI citation rate</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>40%</div>
-              <div className="aipush-seo-stat-label">Of queries now touch AI answers</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>20</div>
-              <div className="aipush-seo-stat-label">Businesses served</div>
-            </div>
-          </div>
 
           <h2>Why Do Businesses Need an AI SEO Consultant in 2026?</h2>
           <p>
-            Businesses need an AI SEO consultant because a growing share of product research, service recommendations, and purchase-decision queries now flows through AI assistants rather than traditional search results. Companies invisible to AI systems are losing traffic they never see in their analytics because the customer journey now starts inside a chat window, not a search results page.
+            Businesses need an AI SEO consultant because customers put product research, service recommendation, and purchase-decision queries to AI assistants as well as to traditional search. A company invisible to AI systems loses those customers without seeing it in its analytics, because that journey starts inside a chat window, not a search results page.
           </p>
           <p>
-            The shift is quantifiable. An estimated 40% of discovery-intent queries now involve AI-generated answers through ChatGPT, Perplexity, or Google AI Overviews. Users who receive brand recommendations from AI assistants treat them with higher trust than search results because the AI has already filtered and evaluated options. Businesses absent from these responses lose not just clicks but purchase-ready customers who never learn the business exists. A traditional SEO consultant can maintain your Google rankings, but only an AI SEO consultant can ensure your business appears when users ask AI assistants questions like "What is the best CRM for a small team?" or "Which plumber near me offers same-day emergency service?" Understanding the mechanics of <Link to="/ai-search-optimization">how AI search engines select sources</Link> is the foundation of this work.
+            Businesses absent from AI-generated answers lose not just clicks but purchase-ready customers who never learn the business exists. A traditional SEO consultant can maintain your Google rankings, but only an AI SEO consultant can ensure your business appears when users ask AI assistants questions like "What is the best CRM for a small team?" or "Which plumber near me offers same-day emergency service?" Understanding the mechanics of <Link to="/ai-search-optimization">how AI search engines select sources</Link> is the foundation of this work.
           </p>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Content structure audit</span><span>95%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "95%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Schema markup implementation</span><span>88%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "88%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>AI citation monitoring</span><span>82%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "82%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Topic cluster strategy</span><span>76%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "76%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Server-side rendering audit</span><span>71%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "71%"}} />
-              </div>
-            </div>
-          </div>
 
           <h2>What Services Does an AI SEO Consultant Provide?</h2>
           <p>
@@ -285,42 +223,42 @@ export function AiSeoConsultant() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">4</div>
               <h3 className="aipush-seo-timeline-title">Schema implementation</h3>
-              <p className="aipush-seo-timeline-text">Deploy JSON-LD structured data across the entire site. Organization schema on the homepage, Article schema on content pages, Product or Service schemas on offering pages, BreadcrumbList on all pages. Validate all markup before deployment. Pages with complete schema achieve 40% higher retrieval rates.</p>
+              <p className="aipush-seo-timeline-text">Deploy JSON-LD structured data across the entire site. Organization schema on the homepage, Article schema on content pages, Product or Service schemas on offering pages, BreadcrumbList on all pages. Validate all markup before deployment.</p>
             </div>
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Scaled publishing</h3>
-              <p className="aipush-seo-timeline-text">Launch a consistent publishing cadence of 5-20 new answer pages per week, each targeting a distinct query. Automated platforms like AIPUSH generate 20 pages daily per client, building topical density at a pace manual content cannot match. The consultant defines the strategy; automation executes at scale.</p>
+              <p className="aipush-seo-timeline-text">Launch a consistent publishing cadence of 5-20 new answer pages per week, each targeting a distinct query. The consultant defines the strategy; automation executes at scale.</p>
             </div>
           </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>How much does an AI SEO consultant cost?</h3>
-            <p>AI SEO consulting rates typically range from $150-$400 per hour for experienced practitioners, or $3,000-$10,000 per month for retainer engagements. The cost reflects the specialized knowledge required. However, many businesses find that automated AI optimization platforms deliver comparable results at a fraction of the cost, particularly for content production and schema implementation at scale.</p>
+            <p>AI SEO consulting rates typically range from $150-$400 per hour for experienced practitioners, or $3,000-$10,000 per month for retainer engagements. The cost reflects the specialized knowledge required.</p>
 
             <h3>Can I do AI SEO myself without a consultant?</h3>
-            <p>Yes, if you are willing to invest time in learning the discipline. The core principles (server-rendered HTML, answer-first content, structured data, topic clustering, and consistent publishing) are documented and actionable. Platforms like AIPUSH automate the most labor-intensive aspects. A consultant adds value primarily in strategy, technical audits, and custom implementations that automated tools do not cover.</p>
+            <p>Yes, if you are willing to invest time in learning the discipline. The core principles (server-rendered HTML, answer-first content, structured data, topic clustering, and consistent publishing) are documented and actionable. Automated platforms handle the most labor-intensive aspects. A consultant adds value primarily in strategy, technical audits, and custom implementations that automated tools do not cover.</p>
 
             <h3>How long does it take to see results from AI SEO consulting?</h3>
-            <p>Most businesses see initial AI citations within 4-8 weeks of implementing structured, answer-first content. Retrieval-augmented systems can surface new content within days. The compounding effect of topical authority means citation frequency increases over time. A good AI SEO consultant sets realistic timelines and provides citation monitoring to track progress objectively.</p>
+            <p>Retrieval-augmented systems can surface new content within days. A good AI SEO consultant sets realistic timelines and provides citation monitoring to track progress objectively.</p>
 
             <h3>Do I still need traditional SEO if I hire an AI SEO consultant?</h3>
-            <p>Yes. Traditional SEO and AI SEO are complementary channels, not replacements. Google still drives the majority of web traffic, and traditional SEO fundamentals remain important. Many AI SEO improvements (clear headings, structured data, fast sites) also boost Google rankings. The best approach combines both disciplines, which is why many AI SEO consultants also maintain traditional SEO competency.</p>
+            <p>Yes. Traditional SEO and AI SEO are complementary channels, not replacements. Traditional SEO fundamentals remain important. Many AI SEO improvements (clear headings, structured data, fast sites) also boost Google rankings. The best approach combines both disciplines, which is why many AI SEO consultants also maintain traditional SEO competency.</p>
 
             <h3>What is the difference between an AI SEO consultant and an AI SEO tool?</h3>
-            <p>A consultant provides strategy, audits, and custom recommendations tailored to your specific business. An AI SEO tool automates execution: content generation, schema deployment, and publishing at scale. The two work best together — a consultant defines the strategy, and a tool like AIPUSH executes it at a cadence no manual process can sustain. For businesses with straightforward needs, an automated platform alone may be sufficient.</p>
+            <p>A consultant provides strategy, audits, and custom recommendations tailored to your specific business. An AI SEO tool automates execution: content generation, schema deployment, and publishing at scale. The two can work together: a consultant defines the strategy, and a tool executes it. For businesses with straightforward needs, an automated platform alone may be sufficient.</p>
           </div>
 
           <h2>Should You Hire an AI SEO Consultant or Automate with AI Tools?</h2>
           <p>
-            The answer depends on your business complexity. If you need custom strategy, competitive analysis, and technical audits for a unique market position, an AI SEO consultant provides irreplaceable expertise. If your primary need is consistent, high-quality content production and schema implementation at scale, automated platforms deliver better cost-efficiency. The most effective approach for most businesses is to combine consultant-led strategy with automated execution — define what to build with expert guidance, then use platforms like AIPUSH to build it at a pace that compounds topical authority. Our system generates 20 Per day, all-inclusive per client, each passing audit gates for content quality, uniqueness, and schema completeness. Whether you hire a consultant, automate, or do both, the key is to start building your AI visibility now while the field is still young enough for early movers to establish lasting advantages.
+            The answer depends on your business complexity. If you need custom strategy, competitive analysis, and technical audits for a unique market position, an AI SEO consultant provides irreplaceable expertise. If your primary need is consistent content production and schema implementation at scale, that work can be automated. You can also combine the two: define what to build with expert guidance, then use automated platforms to build it. Whether you hire a consultant, automate, or do both, the key is to start building your AI visibility now while the field is still young enough for early movers to establish lasting advantages.
           </p>
           <p>
-            Ready to automate the execution side of AI SEO? <Link to="/login">Start with AIPUSH</Link> and let our system generate optimized, AI-ready pages for your business at scale. Explore our guides on <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, <Link to="/optimize-website-for-ai">website optimization for AI</Link>, and <Link to="/how-to-appear-in-ai-answers">appearing in AI answers</Link> for the strategic foundation any AI SEO consultant would recommend.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, <Link to="/optimize-website-for-ai">website optimization for AI</Link>, and <Link to="/how-to-appear-in-ai-answers">appearing in AI answers</Link> for the strategic foundation any AI SEO consultant would recommend.
           </p>
 
-          <InlineSignup pageSlug="ai-seo-consultant" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="ai-seo-consultant" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-seo-services">AI SEO Services</Link>

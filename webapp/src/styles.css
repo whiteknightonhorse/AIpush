@@ -14140,7 +14140,7 @@ body.has-sticky-bar { scroll-padding-top: 108px; /* 48 bar + 60 header */ }
 }
 
 /* ======================================================================
-   AD LANDING PAGES — Shared styles for /ads/* keyword pages
+   AD LANDING PAGES — Shared styles for keyword landing pages
    Namespace: .adlp-*
    Append-only. Do not modify styles above this block.
    ====================================================================== */

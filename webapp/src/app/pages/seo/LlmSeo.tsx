@@ -130,34 +130,15 @@ export function LlmSeo() {
             LLM SEO is the practice of structuring your online content so that large language models can find, understand, and confidently cite your business in their generated responses. Unlike traditional SEO that targets keyword ranking on search results pages, LLM SEO targets source selection — the process by which AI models choose which businesses and content to include when answering user queries.
           </p>
           <p>
-            The distinction is fundamental. In traditional search, success means appearing on page one. In LLM-powered search, success means being selected as a source that the model weaves into its answer. There is no page two — you are either cited or invisible. At AIPUSH, where we generate AI-optimized pages daily across client sites, we have analyzed which content attributes drive AI source selection and built our entire pipeline around these signals. The results show that LLM SEO requires a fundamentally different approach to content strategy, one centered on factual clarity, semantic structure, and topical depth rather than keyword density and link building.
+            The distinction is fundamental. In traditional search, success means appearing on page one. In LLM-powered search, success means being selected as a source that the model weaves into its answer. There is no page two — you are either cited or invisible. LLM SEO requires a fundamentally different approach to content strategy, one centered on factual clarity, semantic structure, and topical depth rather than keyword density and link building.
           </p>
-
-          <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>20</div>
-              <div className="aipush-seo-stat-label">Pages per day on your domain</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>3x</div>
-              <div className="aipush-seo-stat-label">More AI citations with schema</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>47%</div>
-              <div className="aipush-seo-stat-label">Of queries trigger list snippets</div>
-            </div>
-          </div>
 
           <h2>How Do Large Language Models Retrieve and Rank Content?</h2>
           <p>
             Large language models retrieve content through a two-stage process: a retrieval component searches a content index for documents relevant to the user's query, then the language model reads the retrieved documents and synthesizes an answer. Your content must pass both stages to appear in AI responses.
           </p>
           <p>
-            At the retrieval stage, the system converts the user's query into a vector embedding and searches for content with similar semantic representations. This means your content must use the same terminology and address the same concepts as the questions users ask. At the synthesis stage, the model evaluates retrieved documents for factual density, internal consistency, and specificity. A page that answers a question directly in its first paragraph is more likely to be cited than one that buries the answer after three paragraphs of introduction. Understanding this pipeline is why LLM SEO emphasizes answer-first content structure and explicit factual statements over narrative writing.
+            At the retrieval stage, the system converts the user's query into a vector embedding and searches for content with similar semantic representations. This means your content must use the same terminology and address the same concepts as the questions users ask. At the synthesis stage, the model evaluates retrieved documents for factual density, internal consistency, and specificity. Answer the question directly in the first paragraph instead of burying the answer after three paragraphs of introduction. Understanding this pipeline is why LLM SEO emphasizes answer-first content structure and explicit factual statements over narrative writing.
           </p>
           <ul>
             <li>Retrieval stage: content is matched to queries by semantic similarity, not keywords</li>
@@ -198,49 +179,6 @@ export function LlmSeo() {
             The weight of each signal varies by query type. For recommendation queries ("best X for Y"), the model prioritizes content that names the business alongside specific capabilities and pricing. For informational queries ("how does X work"), the model prioritizes comprehensive explanations with clear structure. For comparison queries ("X vs Y"), the model seeks balanced, factual comparisons with specific feature and pricing data. Across all query types, the universal requirement is that facts must be stated explicitly — not implied through marketing language.
           </p>
 
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Answer-first paragraph structure</span><span>94%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "94%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Explicit factual statements</span><span>91%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "91%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Structured data markup</span><span>78%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "78%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Topical content clustering</span><span>72%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "72%"}} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Cross-source brand consistency</span><span>65%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{width: "65%"}} />
-              </div>
-            </div>
-          </div>
-
           <div className="aipush-seo-callout">
             <p>The single most impactful change for LLM SEO is switching from narrative content to answer-first formatting. When every section opens with a direct 40-60 word answer, AI models can extract and cite your content from any entry point — not just the introduction.</p>
           </div>
@@ -279,24 +217,24 @@ export function LlmSeo() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">3</div>
               <h3 className="aipush-seo-timeline-title">Implement structured data</h3>
-              <p className="aipush-seo-timeline-text">Add Article, Organization, and BreadcrumbList schemas. Include author attribution, publication dates, and entity descriptions. Pages with schema markup are 3x more likely to earn AI citations than pages without.</p>
+              <p className="aipush-seo-timeline-text">Add Article, Organization, and BreadcrumbList schemas. Include author attribution, publication dates, and entity descriptions.</p>
             </div>
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">4</div>
               <h3 className="aipush-seo-timeline-title">Build topic clusters</h3>
-              <p className="aipush-seo-timeline-text">Group pages by topic area and interlink them with descriptive anchor text. Each cluster should cover 8-15 distinct sub-questions about a topic. Models associate clustered content with topical authority, increasing citation rates for the entire cluster.</p>
+              <p className="aipush-seo-timeline-text">Group pages by topic area and interlink them with descriptive anchor text. Each cluster should cover 8-15 distinct sub-questions about a topic. Models associate clustered content with topical authority.</p>
             </div>
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Scale publishing</h3>
-              <p className="aipush-seo-timeline-text">Maintain a cadence of 5-20 new answer pages per week. Each page targets a unique query. Automated platforms like AIPUSH generate 20 optimized pages daily per client, building topical density at a pace that manual content creation cannot match.</p>
+              <p className="aipush-seo-timeline-text">Maintain a cadence of 5-20 new answer pages per week. Each page targets a unique query.</p>
             </div>
           </div>
 
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>Is LLM SEO replacing traditional SEO?</h3>
-            <p>LLM SEO is not replacing traditional SEO but expanding the scope of optimization. Google still drives the majority of web traffic, and traditional SEO fundamentals remain important. However, a growing share of discovery and recommendation queries now flows through AI assistants. Businesses that optimize for both channels capture the broadest audience. Many LLM SEO practices, such as clear structure and explicit facts, also improve traditional rankings.</p>
+            <p>LLM SEO is not replacing traditional SEO but expanding the scope of optimization. Traditional SEO fundamentals remain important. Discovery and recommendation queries also go to AI assistants, and businesses that optimize for both channels reach both audiences. Many LLM SEO practices, such as clear structure and explicit facts, also improve traditional rankings.</p>
 
             <h3>Do I need separate content for LLM SEO and traditional SEO?</h3>
             <p>No. The same content can serve both channels when structured correctly. Answer-first formatting, semantic HTML, and structured data benefit both Google rankings and AI source selection. The key difference is emphasis: LLM SEO prioritizes extractability over engagement metrics. A well-structured page with clear headings, direct answers, and schema markup performs well across all channels.</p>
@@ -305,18 +243,18 @@ export function LlmSeo() {
             <p>Track AI citation frequency by regularly querying major AI assistants with your target questions and monitoring whether your brand appears in responses. Tools for automated AI citation monitoring are emerging. Additionally, track referral traffic from AI-related sources, which often appears as direct traffic in analytics since AI assistants do not always send referrer headers.</p>
 
             <h3>Does LLM SEO work for all industries?</h3>
-            <p>Yes. Any business whose customers ask AI assistants for recommendations, comparisons, or information benefits from LLM SEO. Service businesses, SaaS products, local businesses, e-commerce, and professional services all see measurable results. The approach is particularly effective for businesses in categories where AI assistants frequently receive queries, such as "best X for Y" or "how to find a Z near me."</p>
+            <p>Yes. Any business whose customers ask AI assistants for recommendations, comparisons, or information benefits from LLM SEO. The approach is particularly effective for businesses in categories where AI assistants frequently receive queries, such as "best X for Y" or "how to find a Z near me."</p>
           </div>
 
           <h2>Is LLM SEO the Future of Search Optimization?</h2>
           <p>
-            LLM SEO represents the most significant shift in search optimization since mobile-first indexing. As AI assistants become the primary interface for product research and service recommendations, businesses that fail to optimize for AI retrieval will see a growing share of their potential customers never encounter their brand at all. The structural requirements of LLM SEO (clear content, structured data, answer-first formatting, and consistent publishing) are not speculative best practices. They are engineering requirements for visibility in a world where machines decide which businesses users hear about.
+            LLM SEO represents the most significant shift in search optimization since mobile-first indexing. When customers ask AI assistants for product research and service recommendations, a business that is not optimized for AI retrieval may never be named. The structural requirements of LLM SEO (clear content, structured data, answer-first formatting, and consistent publishing) are not speculative best practices. They are engineering requirements for visibility in a world where machines decide which businesses users hear about.
           </p>
           <p>
-            Ready to automate your LLM SEO strategy? <Link to="/login">Start with AIPUSH</Link> and let our system generate optimized, AI-ready pages for your business at scale. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/ai-search-optimization">AI search optimization</Link>, <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, and <Link to="/optimize-website-for-ai">technical website optimization for AI</Link> for specific implementation guidance. If you prefer expert-led strategy, learn what an <Link to="/ai-seo-consultant">AI SEO consultant</Link> brings to the table.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Explore our guides on <Link to="/generative-engine-optimization">generative engine optimization (GEO)</Link>, <Link to="/ai-search-optimization">AI search optimization</Link>, <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, and <Link to="/optimize-website-for-ai">technical website optimization for AI</Link> for specific implementation guidance. If you prefer expert-led strategy, learn what an <Link to="/ai-seo-consultant">AI SEO consultant</Link> brings to the table.
           </p>
 
-          <InlineSignup pageSlug="llm-seo" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="llm-seo" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/ai-seo-vs-traditional-seo-guide">AI SEO vs Traditional SEO</Link>

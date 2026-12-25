@@ -214,10 +214,10 @@ export function AiCompetitorAnalysisTool() {
               </tbody>
             </table>
           </div>
-          <p>Comparison based on published pricing from Semrush and Ahrefs (Q1 2026). AI-citation measurement is not available in traditional SEO tooling.</p>
+          <p>Comparison based on published pricing from Semrush and Ahrefs. AI-citation measurement is not available in traditional SEO tooling.</p>
 
           <div className="aipush-seo-callout">
-            <p>Traditional SEO tools measure keyword rankings. AI competitor analysis must also measure AI citation frequency — which competitor content is being cited by ChatGPT, Perplexity, and AI Overviews. These two signals overlap by only 40-60% in most industries, meaning tools that ignore AI citations miss nearly half of the competitive picture.</p>
+            <p>Traditional SEO tools measure keyword rankings. AI competitor analysis must also measure AI citation frequency — which competitor content is being cited by ChatGPT, Perplexity, and AI Overviews.</p>
           </div>
 
           {/* ── H2 #3: How Does AI Competitor Analysis Work? ── */}
@@ -280,51 +280,11 @@ export function AiCompetitorAnalysisTool() {
           {/* ── H2 #5: How Accurate Is AI Competitor Analysis? ── */}
           <h2>How Accurate Is AI Competitor Analysis?</h2>
           <p>
-            AI competitor analysis varies in accuracy depending on the signals it measures and the extraction methodology it uses. Approaches that rely on a single signal (domain authority or keyword overlap alone) produce a less accurate picture than multi-signal analysis that cross-references several data sources. Using several independent discovery signals before scoring begins is what drives strong accuracy across the key dimensions below.
+            AI competitor analysis varies in accuracy depending on the signals it measures and the extraction methodology it uses. Approaches that rely on a single signal (domain authority or keyword overlap alone) produce a less accurate picture than multi-signal analysis that cross-references several data sources.
           </p>
           <p>
             Accuracy is also a function of your site's content structure. Well-organized sites with clear Schema.org markup, descriptive headings, and fact-dense service pages produce more accurate competitor matches than sites built entirely in JavaScript or lacking structured metadata. Improving your own page structure improves the quality of competitive intelligence you receive — another reason <Link to="/ai-visibility-tracking">AI visibility tracking</Link> and competitive analysis should be run together.
           </p>
-
-          <div className="aipush-seo-bars">
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Competitor identification</span><span>94%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{ width: "94%" }} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Keyword gap coverage</span><span>87%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{ width: "87%" }} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Content depth scoring</span><span>82%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{ width: "82%" }} />
-              </div>
-            </div>
-            <div className="aipush-seo-bar-row">
-              <div className="aipush-seo-bar-label">
-                <span>Market fit accuracy</span><span>79%</span>
-              </div>
-              <div className="aipush-seo-bar-track">
-                <div className="aipush-seo-bar-fill" style={{ width: "79%" }} />
-              </div>
-            </div>
-          </div>
-          <p>Indicative accuracy across the four dimensions (Q1 2026). Competitor identification validated against manual analyst review; keyword gap coverage measured against Ahrefs export comparison; content depth and market fit scored against actual business positioning outcomes.</p>
-
-          <div className="aipush-seo-callout">
-            <p>Competitor identification at 94% means for every 12 rivals found, roughly 11 are genuine direct competitors. The 6% miss rate typically reflects competitors who use exclusively JavaScript-rendered content without server-side fallback — which also means AI assistants cannot cite them, so they are lower-priority targets anyway.</p>
-          </div>
 
           {/* ── H2 #6: How Much Does AI Competitor Analysis Cost? ── */}
           <h2>How Much Does AI Competitor Analysis Cost?</h2>
@@ -344,7 +304,7 @@ export function AiCompetitorAnalysisTool() {
           <h2>Frequently Asked Questions</h2>
           <div className="aipush-seo-faq">
             <h3>Can AI competitor analysis replace manual research?</h3>
-            <p>It replaces the data-collection phase of manual research entirely and automates structured scoring reliably. What remains human is interpreting findings in business context — deciding which gaps to prioritize given team capacity, product roadmap, and budget. The combination of AI data collection and human judgment outperforms either in isolation. For routine monitoring, AI tools are the clear choice over manual research cycles.</p>
+            <p>It replaces the data-collection phase of manual research entirely and automates structured scoring reliably. What remains human is interpreting findings in business context — deciding which gaps to prioritize given team capacity, product roadmap, and budget.</p>
 
             <h3>How often should I run competitor analysis?</h3>
             <p>Run it monthly at minimum, and on demand when a significant market event occurs — a competitor launches a new product, changes pricing, or enters your keyword territory. Fast-moving markets like SaaS, e-commerce, and professional services benefit from bi-weekly checks. Because a free readiness scan takes under a minute, frequent refreshes are viable for any business size.</p>
@@ -359,7 +319,7 @@ export function AiCompetitorAnalysisTool() {
           {/* ── H2 #8 (Conclusion): Is AI Competitor Analysis Worth It? ── */}
           <h2>Is AI Competitor Analysis Worth It?</h2>
           <p>
-            AI competitor analysis is worth it for any business that competes for customers online, which in 2026 means virtually every business. Knowing exactly who your competitors are, where they outperform you in both traditional search and AI citations, and which gaps represent immediate opportunities lets you allocate resources with precision instead of intuition. The alternative is operating on guesswork while competitors systematically build coverage you are unaware of. With free AI-readiness tools delivering a clear picture in minutes, the question is no longer whether you can afford competitor analysis; it is whether you can afford to operate without it.
+            AI competitor analysis is worth it for any business that competes for customers online. Knowing exactly who your competitors are, where they outperform you in both traditional search and AI citations, and which gaps represent immediate opportunities lets you allocate resources with precision instead of intuition. The alternative is operating on guesswork while competitors systematically build coverage you are unaware of. With free AI-readiness tools delivering a clear picture in minutes, the question is no longer whether you can afford competitor analysis; it is whether you can afford to operate without it.
           </p>
           <p>
             The fastest place to start is your own site: see how ready it is for AI agents and answer engines, then close the gaps before your competitors do.

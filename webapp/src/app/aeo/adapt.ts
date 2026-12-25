@@ -7,7 +7,7 @@ export type Status = "pass" | "fail" | "skip" | "info";
 export interface Check { id: string; title: string; status: Status; goal: string; result: string; how: string; res: { t: string; u: string }[]; copy: string; why: string; tech: string; skillSlug: string | null; scoring: boolean; locked?: boolean; issue?: string; }
 export interface Category { id: string; label: string; blurb: string; score: number; passed: number; total: number; assessed: boolean; skipped: number; notScored: number; checks: Check[]; }
 export interface Level { n: number; name: string; }
-export interface Data { url: string; access: "ok" | "blocked"; accessText: string; score: number | null; catalogVersion: number; ladderLevel: number | null; level: Level | null; categories: Category[]; commerce: Category | null; markdown: string; }
+export interface Data { url: string; access: "ok" | "blocked" | "unreachable"; accessText: string; score: number | null; catalogVersion: number; ladderLevel: number | null; level: Level | null; categories: Category[]; commerce: Category | null; markdown: string; }
 
 export function docLabel(u: string): string {
   try {
@@ -36,8 +36,8 @@ export function adapt(resp: any): Data {
     };
     (byCat[f.category] ||= []).push(ch);
   }
-  // A scan our request was refused on measured nothing: no score, no rows, no fixes.
-  const blocked = resp.access === "blocked";
+  // A refused or unanswered scan measured nothing: no score, no rows, no fixes.
+  const blocked = resp.access === "blocked" || resp.access === "unreachable";
   const cats: any[] = !blocked && Array.isArray(resp.categories) ? resp.categories : [];
   const categories: Category[] = cats
     .filter((c) => c.id !== "commerce")
@@ -57,7 +57,7 @@ export function adapt(resp: any): Data {
     ? { id: "commerce", label: "Commerce", blurb: CATEGORY_BLURBS.commerce ?? "", score: 0, passed: 0, total: 0, assessed: true, skipped: 0, notScored: 0, checks: commerceChecks }
     : null;
   return {
-    url: resp.url, access: blocked ? "blocked" : "ok", accessText: typeof resp.accessText === "string" ? resp.accessText : "",
+    url: resp.url, access: blocked ? resp.access : "ok", accessText: typeof resp.accessText === "string" ? resp.accessText : "",
     score: typeof resp.score === "number" ? resp.score : null,
     catalogVersion: typeof resp.catalogVersion === "number" ? resp.catalogVersion : 1,
     ladderLevel: typeof resp.ladderLevel === "number" ? resp.ladderLevel : null,

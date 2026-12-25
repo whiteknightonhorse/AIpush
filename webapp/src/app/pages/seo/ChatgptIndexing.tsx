@@ -130,14 +130,10 @@ export function ChatgptIndexing() {
             ChatGPT indexing refers to the process by which AI models discover, process, and store your content so it can be retrieved and cited in AI-generated responses. Unlike Google indexing, which maintains a real-time catalog of web pages, ChatGPT indexing operates through two distinct layers: training data ingestion and retrieval-augmented search.
           </p>
           <p>
-            The term carries baggage from traditional search. Many business owners assume they can "submit" their site for indexing or that publishing a page immediately makes it visible to ChatGPT. This is not how it works. The base model is trained on a large corpus of text data at specific points in time. It learns patterns, facts, and associations from that data but does not know specific URLs. On top of this, retrieval-augmented generation (RAG) systems can access fresher content through real-time web search. At AIPUSH, where we publish AI-optimized pages daily across client sites, we have mapped exactly how each layer processes content and what determines whether your pages enter the retrieval pipeline.
+            The term carries baggage from traditional search. Many business owners assume they can "submit" their site for indexing or that publishing a page immediately makes it visible to ChatGPT. This is not how it works. The base model is trained on a large corpus of text data at specific points in time. It learns patterns, facts, and associations from that data but does not know specific URLs. On top of this, retrieval-augmented generation (RAG) systems can access fresher content through real-time web search.
           </p>
 
           <div className="aipush-seo-stats">
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-indigo)"}}>$2.67</div>
-              <div className="aipush-seo-stat-label">Per day, all-inclusive</div>
-            </div>
             <div>
               <div className="aipush-seo-stat-number" style={{color: "var(--color-green)"}}>2</div>
               <div className="aipush-seo-stat-label">Indexing layers (training + RAG)</div>
@@ -145,10 +141,6 @@ export function ChatgptIndexing() {
             <div>
               <div className="aipush-seo-stat-number" style={{color: "var(--color-gold)"}}>Days</div>
               <div className="aipush-seo-stat-label">RAG content freshness</div>
-            </div>
-            <div>
-              <div className="aipush-seo-stat-number" style={{color: "var(--color-purple)"}}>20</div>
-              <div className="aipush-seo-stat-label">Sites optimized for AI indexing</div>
             </div>
           </div>
 
@@ -242,12 +234,12 @@ export function ChatgptIndexing() {
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">4</div>
               <h3 className="aipush-seo-timeline-title">Maintain XML sitemap</h3>
-              <p className="aipush-seo-timeline-text">Keep your XML sitemap current with all published content pages. Include last-modified dates. Submit to Google Search Console — pages indexed by Google are more likely to appear in AI retrieval indexes since some AI systems use Google's index as a content source.</p>
+              <p className="aipush-seo-timeline-text">Keep your XML sitemap current with all published content pages. Include last-modified dates. Submit to Google Search Console, since some AI systems use Google's index as a content source.</p>
             </div>
             <div className="aipush-seo-timeline-step">
               <div className="aipush-seo-timeline-badge">5</div>
               <h3 className="aipush-seo-timeline-title">Publish consistently</h3>
-              <p className="aipush-seo-timeline-text">Maintain a regular publishing cadence. Fresh content enters retrieval indexes faster than stale content. AIPUSH generates 20 pages daily per client, each targeting a distinct query, ensuring a steady flow of new content into AI retrieval pipelines. Consistent publishing builds the topical density that AI systems associate with authoritative sources.</p>
+              <p className="aipush-seo-timeline-text">Maintain a regular publishing cadence. Fresh content enters retrieval indexes faster than stale content. Consistent publishing builds the topical density that AI systems associate with authoritative sources.</p>
             </div>
           </div>
 
@@ -274,10 +266,10 @@ export function ChatgptIndexing() {
             AI indexing is not replacing traditional search indexing but running alongside it as a parallel discovery channel. Google's index and AI retrieval systems serve different user intents: Google excels at navigational and broad informational queries, while AI systems excel at recommendation, comparison, and complex decision queries. Businesses that optimize for both channels capture the broadest possible audience. The structural improvements required for ChatGPT indexing (server-rendered HTML, clear content structure, structured data) also strengthen traditional search performance, making dual optimization a strategy with no trade-offs.
           </p>
           <p>
-            Ready to ensure your content is indexed by AI systems? <Link to="/login">Start with AIPUSH</Link> and let our pipeline generate AI-indexed content automatically. Learn more about <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link>, <Link to="/how-to-get-mentioned-in-chatgpt">earning brand mentions in AI responses</Link>, and <Link to="/add-my-business-to-chatgpt">how to add your business to ChatGPT</Link> to build a comprehensive AI visibility strategy.
+            Start with your own site: the free <Link to="/">AIPUSH AEO analyzer</Link> scores how ready it is for AI agents and answer engines and hands you copy-ready fixes, with no account and no card. Learn more about <Link to="/how-to-rank-in-chatgpt">ranking in ChatGPT</Link> and <Link to="/how-to-get-mentioned-in-chatgpt">earning brand mentions in AI responses</Link> to build a comprehensive AI visibility strategy.
           </p>
 
-          <InlineSignup pageSlug="chatgpt-indexing" ctaText="Start Free — $79.99/mo" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
+          <InlineSignup pageSlug="chatgpt-indexing" ctaText="Analyze your site free" ctaLocation="final" onCtaFire={() => {}} variant="theme" />
 
           <nav className="aipush-seo-related">
             <Link to="/how-to-rank-in-chatgpt">How to Rank in ChatGPT</Link>
